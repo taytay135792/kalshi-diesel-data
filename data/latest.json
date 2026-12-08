@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-08T16:17:22+00:00",
+ "generated_at_utc": "2026-12-08T16:20:53+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC09-T5.490",
@@ -200,8 +200,8 @@
    "ticker": "KXDIESELD-26DEC09-T5.415",
    "event_ticker": "KXDIESELD-26DEC09",
    "floor_strike": 5.415,
-   "yes_bid_dollars": "0.0700",
-   "yes_ask_dollars": "0.0900",
+   "yes_bid_dollars": "0.0600",
+   "yes_ask_dollars": "0.0800",
    "last_price_dollars": "0.0700",
    "volume_fp": "20697.14",
    "volume_24h_fp": "20687.14",
@@ -213,8 +213,8 @@
    "ticker": "KXDIESELD-26DEC09-T5.410",
    "event_ticker": "KXDIESELD-26DEC09",
    "floor_strike": 5.41,
-   "yes_bid_dollars": "0.0600",
-   "yes_ask_dollars": "0.1100",
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.2300",
    "last_price_dollars": "0.0600",
    "volume_fp": "5713.25",
    "volume_24h_fp": "5703.25",
@@ -513,7 +513,7 @@
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.28,
    "yes_bid_dollars": "0.3600",
-   "yes_ask_dollars": "0.3700",
+   "yes_ask_dollars": "0.3800",
    "last_price_dollars": "0.4000",
    "volume_fp": "2001.46",
    "volume_24h_fp": "1770.78",
@@ -526,7 +526,7 @@
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.26,
    "yes_bid_dollars": "0.6500",
-   "yes_ask_dollars": "0.6700",
+   "yes_ask_dollars": "0.6800",
    "last_price_dollars": "0.6900",
    "volume_fp": "4853.82",
    "volume_24h_fp": "3737.67",
@@ -553,15 +553,326 @@
   "diesel": null,
   "candidates": [],
   "page_text_matches": [],
+  "api_probe": {
+   "/api/LiveAvg/?id=500000&countryID=500000&fuelType=1": {
+    "LastUpdatedTime": "2026-12-06T18:13:20.17",
+    "LiveTickingAvg": 3.432,
+    "LiveTickingTrend": null,
+    "DBLoadTime": "2026-12-06T07:04:59.1366667",
+    "AvgPriceDict": {
+     "OneYearAgo": {
+      "AvgTimeFrame": 6,
+      "date": "2025-12-06T00:00:00-05:00",
+      "AvgPrice": 2.941,
+      "PriceChange": 0.491,
+      "priceTrend": 1
+     },
+     "OneMonthAgo": {
+      "AvgTimeFrame": 4,
+      "date": "2026-11-06T00:00:00-05:00",
+      "AvgPrice": 4.028,
+      "PriceChange": -0.596,
+      "priceTrend": 2
+     },
+     "OneWeekAgo": {
+      "AvgTimeFrame": 3,
+      "date": "2026-11-29T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     },
+     "OneDayAgo": {
+      "AvgTimeFrame": 2,
+      "date": "2026-12-05T00:00:00-05:00",
+      "AvgPrice": 3.458,
+      "PriceChange": -0.026,
+      "priceTrend": 2
+     },
+     "Today": {
+      "AvgTimeFrame": 1,
+      "date": "2026-12-06T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     }
+    }
+   },
+   "/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=50000": "HTTP 404",
+   "/api/LiveAvg/?id=500000&countryID=500000&fuelType=2": {
+    "LastUpdatedTime": "2026-12-06T18:13:20.17",
+    "LiveTickingAvg": 3.432,
+    "LiveTickingTrend": null,
+    "DBLoadTime": "2026-12-06T07:04:59.1366667",
+    "AvgPriceDict": {
+     "OneYearAgo": {
+      "AvgTimeFrame": 6,
+      "date": "2025-12-06T00:00:00-05:00",
+      "AvgPrice": 2.941,
+      "PriceChange": 0.491,
+      "priceTrend": 1
+     },
+     "OneMonthAgo": {
+      "AvgTimeFrame": 4,
+      "date": "2026-11-06T00:00:00-05:00",
+      "AvgPrice": 4.028,
+      "PriceChange": -0.596,
+      "priceTrend": 2
+     },
+     "OneWeekAgo": {
+      "AvgTimeFrame": 3,
+      "date": "2026-11-29T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     },
+     "OneDayAgo": {
+      "AvgTimeFrame": 2,
+      "date": "2026-12-05T00:00:00-05:00",
+      "AvgPrice": 3.458,
+      "PriceChange": -0.026,
+      "priceTrend": 2
+     },
+     "Today": {
+      "AvgTimeFrame": 1,
+      "date": "2026-12-06T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     }
+    }
+   },
+   "/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=2&timeType=1&masterRegionType=6&masterRegionIDForRanking=50000": "HTTP 404",
+   "/api/LiveAvg/?id=500000&countryID=500000&fuelType=3": {
+    "LastUpdatedTime": "2026-12-06T18:13:20.17",
+    "LiveTickingAvg": 3.432,
+    "LiveTickingTrend": null,
+    "DBLoadTime": "2026-12-06T07:04:59.1366667",
+    "AvgPriceDict": {
+     "OneYearAgo": {
+      "AvgTimeFrame": 6,
+      "date": "2025-12-06T00:00:00-05:00",
+      "AvgPrice": 2.941,
+      "PriceChange": 0.491,
+      "priceTrend": 1
+     },
+     "OneMonthAgo": {
+      "AvgTimeFrame": 4,
+      "date": "2026-11-06T00:00:00-05:00",
+      "AvgPrice": 4.028,
+      "PriceChange": -0.596,
+      "priceTrend": 2
+     },
+     "OneWeekAgo": {
+      "AvgTimeFrame": 3,
+      "date": "2026-11-29T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     },
+     "OneDayAgo": {
+      "AvgTimeFrame": 2,
+      "date": "2026-12-05T00:00:00-05:00",
+      "AvgPrice": 3.458,
+      "PriceChange": -0.026,
+      "priceTrend": 2
+     },
+     "Today": {
+      "AvgTimeFrame": 1,
+      "date": "2026-12-06T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     }
+    }
+   },
+   "/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=3&timeType=1&masterRegionType=6&masterRegionIDForRanking=50000": "HTTP 404",
+   "/api/LiveAvg/?id=500000&countryID=500000&fuelType=4": {
+    "LastUpdatedTime": "2026-12-06T18:13:20.17",
+    "LiveTickingAvg": 3.432,
+    "LiveTickingTrend": null,
+    "DBLoadTime": "2026-12-06T07:04:59.1366667",
+    "AvgPriceDict": {
+     "OneYearAgo": {
+      "AvgTimeFrame": 6,
+      "date": "2025-12-06T00:00:00-05:00",
+      "AvgPrice": 2.941,
+      "PriceChange": 0.491,
+      "priceTrend": 1
+     },
+     "OneMonthAgo": {
+      "AvgTimeFrame": 4,
+      "date": "2026-11-06T00:00:00-05:00",
+      "AvgPrice": 4.028,
+      "PriceChange": -0.596,
+      "priceTrend": 2
+     },
+     "OneWeekAgo": {
+      "AvgTimeFrame": 3,
+      "date": "2026-11-29T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     },
+     "OneDayAgo": {
+      "AvgTimeFrame": 2,
+      "date": "2026-12-05T00:00:00-05:00",
+      "AvgPrice": 3.458,
+      "PriceChange": -0.026,
+      "priceTrend": 2
+     },
+     "Today": {
+      "AvgTimeFrame": 1,
+      "date": "2026-12-06T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     }
+    }
+   },
+   "/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=4&timeType=1&masterRegionType=6&masterRegionIDForRanking=50000": "HTTP 404",
+   "/api/LiveAvg/?id=500000&countryID=500000&fuelType=5": {
+    "LastUpdatedTime": "2026-12-06T18:13:20.17",
+    "LiveTickingAvg": 3.432,
+    "LiveTickingTrend": null,
+    "DBLoadTime": "2026-12-06T07:04:59.1366667",
+    "AvgPriceDict": {
+     "OneYearAgo": {
+      "AvgTimeFrame": 6,
+      "date": "2025-12-06T00:00:00-05:00",
+      "AvgPrice": 2.941,
+      "PriceChange": 0.491,
+      "priceTrend": 1
+     },
+     "OneMonthAgo": {
+      "AvgTimeFrame": 4,
+      "date": "2026-11-06T00:00:00-05:00",
+      "AvgPrice": 4.028,
+      "PriceChange": -0.596,
+      "priceTrend": 2
+     },
+     "OneWeekAgo": {
+      "AvgTimeFrame": 3,
+      "date": "2026-11-29T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     },
+     "OneDayAgo": {
+      "AvgTimeFrame": 2,
+      "date": "2026-12-05T00:00:00-05:00",
+      "AvgPrice": 3.458,
+      "PriceChange": -0.026,
+      "priceTrend": 2
+     },
+     "Today": {
+      "AvgTimeFrame": 1,
+      "date": "2026-12-06T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     }
+    }
+   },
+   "/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=5&timeType=1&masterRegionType=6&masterRegionIDForRanking=50000": "HTTP 404",
+   "/api/LiveAvg/?id=500000&countryID=500000&fuelType=6": {
+    "LastUpdatedTime": "2026-12-06T18:13:20.17",
+    "LiveTickingAvg": 3.432,
+    "LiveTickingTrend": null,
+    "DBLoadTime": "2026-12-06T07:04:59.1366667",
+    "AvgPriceDict": {
+     "OneYearAgo": {
+      "AvgTimeFrame": 6,
+      "date": "2025-12-06T00:00:00-05:00",
+      "AvgPrice": 2.941,
+      "PriceChange": 0.491,
+      "priceTrend": 1
+     },
+     "OneMonthAgo": {
+      "AvgTimeFrame": 4,
+      "date": "2026-11-06T00:00:00-05:00",
+      "AvgPrice": 4.028,
+      "PriceChange": -0.596,
+      "priceTrend": 2
+     },
+     "OneWeekAgo": {
+      "AvgTimeFrame": 3,
+      "date": "2026-11-29T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     },
+     "OneDayAgo": {
+      "AvgTimeFrame": 2,
+      "date": "2026-12-05T00:00:00-05:00",
+      "AvgPrice": 3.458,
+      "PriceChange": -0.026,
+      "priceTrend": 2
+     },
+     "Today": {
+      "AvgTimeFrame": 1,
+      "date": "2026-12-06T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     }
+    }
+   },
+   "/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=6&timeType=1&masterRegionType=6&masterRegionIDForRanking=50000": "HTTP 404",
+   "/api/LiveAvg/?id=500000&countryID=500000": {
+    "LastUpdatedTime": "2026-12-06T18:13:20.17",
+    "LiveTickingAvg": 3.432,
+    "LiveTickingTrend": null,
+    "DBLoadTime": "2026-12-06T07:04:59.1366667",
+    "AvgPriceDict": {
+     "OneYearAgo": {
+      "AvgTimeFrame": 6,
+      "date": "2025-12-06T00:00:00-05:00",
+      "AvgPrice": 2.941,
+      "PriceChange": 0.491,
+      "priceTrend": 1
+     },
+     "OneMonthAgo": {
+      "AvgTimeFrame": 4,
+      "date": "2026-11-06T00:00:00-05:00",
+      "AvgPrice": 4.028,
+      "PriceChange": -0.596,
+      "priceTrend": 2
+     },
+     "OneWeekAgo": {
+      "AvgTimeFrame": 3,
+      "date": "2026-11-29T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     },
+     "OneDayAgo": {
+      "AvgTimeFrame": 2,
+      "date": "2026-12-05T00:00:00-05:00",
+      "AvgPrice": 3.458,
+      "PriceChange": -0.026,
+      "priceTrend": 2
+     },
+     "Today": {
+      "AvgTimeFrame": 1,
+      "date": "2026-12-06T00:00:00-05:00",
+      "AvgPrice": 3.432,
+      "PriceChange": 0,
+      "priceTrend": 3
+     }
+    }
+   }
+  },
   "page_text_head": "\n\nFUEL INSIGHTS\nThe Authoritative Voice On Pump Prices\nHome\nPrice Tools \nFuel Demand\nFuel Blog\nMeet the Analysts\nFAQs\n\nSearch Prices By Region\n\nType or scroll to select country, state or MSA\n \nUS\n \nCAN\n Sign-Up for Late Breaking Email Alerts \nLIVE TICKING AVG\nas of \u00a0 6:13 PM EST 12/06\n\n$3.432\u00a0/gal\n\nUnited States\nRegular Unleaded Gas Prices Compared to the Live Ticking Average:\n\t\n\nPrices are Down\u00a02.6\u00a0\u00a2\n\nfrom Yesterday's Avg* of\u00a0$3.458\n\n\t\n\n\t\n\nPrices are Steady\u00a0+ 0.0\u00a0\u00a2\n\nfrom Last Week's Avg* of\u00a0$3.432\n\n\t\n\n\t\n\nPrices are Down\u00a059.6\u00a0\u00a2\n\nfrom Last Month's Avg* of\u00a0$4.028\n\n\t\n\n\t\n\nPrices are Up\u00a049.1\u00a0\u00a2\n\nfrom Last Year's Avg* of\u00a0$2.941\n\n\t\n\n* Prices are steady when change is less than \u00b1 0.5\u00a2\n\nUnited States - Average for Regular \n\nRetail Fuel Prices\n\n 2.831 to 3.092 3.100 to 3.210 3.212 to 3.398 3.406 to 3.650 3.699 to 5.518\nUS National\nRetail Milestone for Regular\nRecords Back to 2008\tDate\tPrice\nHighest Recorded Average\t06/16/22\t5.034\nLowest Recorded Average\t12/29/08\t1.592\nHighest Average This Year\t05/07/26\t4.563\nLowest Average This Year\t01/12/26\t2.744\nHighest Average Last Year\t04/04/25\t3.264\nLowest Average Last Year\t12/29/25\t2.764\nHighest Average on This Day\t12/06/26\t3.457\nLowest Average on This Day\t12/06/08\t1.721\n1 Year Ago\n2 Years Ago\nCurrent\n12/1\n1/1\n2/1\n3/1\n4/1\n5/1\n6/1\n7/1\n8/1\n9/1\n10/1\n11/1\n12/1\n2.5\n3\n3.5\n4\n4.5\n5\nClick Here for Interactive Charting\nUS National\nMonthly Price Trends for Regular\n\n\n\n\u00a9 2025 GasBuddy, LLC. All Rights Reserved\n\n\n \n   \nPRICE TOOLS\nHome\nHeat Map\nCharts\nBiggest M"
  },
  "aaa": {
   "url": "https://gasprices.aaa.com/",
   "diesel": null,
-  "regular": null
+  "regular": null,
+  "via": "browser",
+  "html_head": " Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width @keyframes spin{100%{transform:rotate(360deg)}}@keyframes scale{0%, 100%{transform:none}50%{transform:scale3d(1, 1, 1)}}@keyframes stroke{100%{stroke-dashoffset:0}}@keyframes scale-up-center{0%{transform:scale(.01)}100%{transform:scale(1)}}@keyframes success-badge-orbit-in{0%{transform:rotate(-12deg) scale(.6);opacity:0}70%{tra"
  },
  "errors": [
   "gasbuddy: no diesel value found (see discovery file)",
-  "aaa: HTTP Error 403: Forbidden"
+  "aaa: national table not found"
  ]
 }
