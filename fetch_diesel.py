@@ -4,8 +4,8 @@ Every run writes data/snapshots/YYYY-MM-DD/HHMMZ.json and data/latest.json with:
   kalshi       open KXDIESELD (daily) and KXDIESELW (weekly) markets: strike, yes bid/ask, last price, volume
   futures      NY Harbor ULSD (heating oil) futures, front month, from Yahoo Finance's public chart data (delayed),
                plus RBOB gasoline and WTI crude for context
-  fi_heatmap   GasBuddy Fuel Insights heat map switched to Diesel: state diesel averages and their simple mean
-  gb_usa       gasbuddy.com's state price page switched to Diesel, if it offers that
+  fi_heatmap   GasBuddy Fuel Insights heat map data for each fuel type; diesel (fuel type 1, the dearest fuel) gives
+               state diesel averages and their simple mean
 and appends one line per run to data/diesel_live.csv.
 Pages that draw their numbers with JavaScript are read with a headless browser, the way a person would see them.
 The first runs also save the raw data each page loads (data/discovery/), so the parser can be fixed if a page
@@ -23,7 +23,6 @@ UTC = dt.timezone.utc
 KALSHI = "https://api.elections.kalshi.com/trade-api/v2/markets"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 FI_URL = "https://fuelinsights.gasbuddy.com/"
-GB_USA = "https://www.gasbuddy.com/usa"
 YAHOO = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1d&interval=5m"
 DISC = "data/discovery"
 
@@ -144,12 +143,11 @@ def state_prices(body):
 
 def fetch_gasbuddy(errors):
     fi = {"diesel_mean": None, "fuel_types_seen": [], "picked": None}
-    gb = {"diesel_values": [], "picked": None, "diesel_mean": None}
     try:
         from playwright.sync_api import sync_playwright
     except Exception as e:
         errors.append(f"gasbuddy: playwright missing: {e}")
-        return fi, gb
+        return fi
     with sync_playwright() as p:
         b = p.chromium.launch()
         ctx = b.new_context(user_agent=UA, viewport={"width": 1366, "height": 900})
@@ -213,59 +211,17 @@ def fetch_gasbuddy(errors):
         if fi["diesel_mean"] is None:
             errors.append("fi: no diesel state prices (see discovery file)")
         pg.close()
-        # ---- 2. gasbuddy.com state averages, switched to diesel
-        pg = ctx.new_page()
-        caught2 = []
-
-        def on_resp2(r):
-            try:
-                ct = r.headers.get("content-type") or ""
-                if "json" in ct and r.status == 200 and ("graphql" in r.url or "api" in r.url):
-                    caught2.append({"url": r.url, "body": r.json()})
-            except Exception:
-                pass
-        pg.on("response", on_resp2)
-        try:
-            pg.goto(GB_USA, wait_until="domcontentloaded", timeout=60000)
-            pg.wait_for_timeout(6000)
-            gb["page_url"] = pg.url
-            gb["title"] = pg.title()
-            try:
-                gb["switch_html"] = pg.evaluate("""() => { const el = [...document.querySelectorAll('*')].find(e => e.childElementCount < 6 && /Switch to/.test(e.textContent || '') && (e.textContent || '').length < 200);
-                    return el ? el.outerHTML.slice(0, 3000) : null; }""")
-            except Exception:
-                pass
-            gb["picked"] = try_pick_diesel(pg)
-            if not gb["picked"] or "Diesel" not in pg.title():
-                pg.goto(GB_USA + "?fuel=4", wait_until="domcontentloaded", timeout=60000)
-                pg.wait_for_timeout(5000)
-                gb["page_url"] = pg.url
-                gb["title"] = pg.title()
-                gb["picked"] = (gb["picked"] or "") + " url ?fuel=4"
-            pg.wait_for_timeout(6000)
-            txt = pg.inner_text("body")
-            gb["page_text_head"] = re.sub(r"\s+", " ", txt)[:1500]
-            gb["links_fuel"] = sorted(set(a for a in pg.eval_on_selector_all("a", "as => as.map(a => a.href)") if re.search(r"diesel|fuel", a, re.I)))[:30]
-            gb["diesel_values"] = [m.group(0)[:80] for m in re.finditer(r"[Dd]iesel[^\n$]{0,40}\$?\s*\d\.\d{2,3}", txt)][:20]
-            rows = re.findall(r"\n([A-Z][A-Za-z .]+)\n(\d\.\d{3})\n([+-]\d\.\d{3})", txt)
-            gb["states"] = [{"state": a.strip(), "price": float(b), "change": float(c)} for a, b, c in rows]
-            gb["is_diesel"] = bool(re.search(r"diesel", gb.get("title", "") + txt[:3000], re.I))
-            if gb["states"] and gb["is_diesel"]:
-                gb["diesel_mean"] = round(statistics.mean(x["price"] for x in gb["states"]), 3)
-            save_disc("gb_usa.json", {"text": txt[:20000], "responses": caught2[:20]})
-        except Exception as e:
-            errors.append(f"gb_usa: {str(e)[:200]}")
         b.close()
-    return fi, gb
+    return fi
 
 
 def main():
     now = dt.datetime.now(UTC)
     errors = []
-    fi, gb = fetch_gasbuddy(errors)
+    fi = fetch_gasbuddy(errors)
     snap = {"generated_at_utc": now.isoformat(timespec="seconds"),
             "kalshi": fetch_kalshi(errors), "futures": fetch_futures(errors),
-            "fi_heatmap": fi, "gb_usa": gb, "errors": errors}
+            "fi_heatmap": fi, "errors": errors}
     d = f"data/snapshots/{now:%Y-%m-%d}"
     os.makedirs(d, exist_ok=True)
     for p in (f"{d}/{now:%H%M}Z.json", "data/latest.json"):
@@ -276,10 +232,10 @@ def main():
     fu = snap["futures"].get("ulsd") or {}
     with open(csv, "a") as f:
         if new:
-            f.write("utc,ulsd_futures,ulsd_time_utc,fi_state_diesel_mean,gb_state_diesel_mean,kalshi_markets\n")
-        f.write(f"{now.isoformat(timespec='seconds')},{fu.get('price') or ''},{fu.get('price_time_utc') or ''},{fi['diesel_mean'] or ''},{gb.get('diesel_mean') or ''},{len(snap['kalshi'])}\n")
-    print(json.dumps({"ulsd": fu.get("price"), "fi_diesel_mean": fi["diesel_mean"], "fi_picked": fi["picked"], "gb_picked": gb["picked"],
-                      "gb_diesel": gb["diesel_values"][:3], "kalshi_markets": len(snap["kalshi"]), "errors": errors}, indent=1))
+            f.write("utc,ulsd_futures,ulsd_time_utc,fi_state_diesel_mean,kalshi_markets\n")
+        f.write(f"{now.isoformat(timespec='seconds')},{fu.get('price') or ''},{fu.get('price_time_utc') or ''},{fi['diesel_mean'] or ''},{len(snap['kalshi'])}\n")
+    print(json.dumps({"ulsd": fu.get("price"), "fi_diesel_mean": fi["diesel_mean"], "fi_diesel_fuel_type": fi.get("diesel_fuel_type"),
+                      "kalshi_markets": len(snap["kalshi"]), "errors": errors}, indent=1))
 
 
 if __name__ == "__main__":
