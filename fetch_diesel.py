@@ -170,7 +170,7 @@ def fetch_gasbuddy(errors):
             fi["page_url"] = pg.url
             maps0 = [c["url"] for c in caught if "GetMapData" in c["url"]]
             if maps0:
-                urls = {n: re.sub(r"fuelType=\d+", f"fuelType={n}", maps0[0]) for n in range(1, 9)}
+                urls = {str(n): re.sub(r"fuelType=\d+", f"fuelType={n}", maps0[0]) for n in range(1, 9)}
                 got = pg.evaluate("""async (urls) => { const out = {};
                     for (const [k, u] of Object.entries(urls)) {
                         try { const r = await fetch(u, {headers: {"Accept": "application/json"}}); out[k] = r.ok ? await r.json() : ("HTTP " + r.status); }
@@ -189,7 +189,7 @@ def fetch_gasbuddy(errors):
                     fi["diesel_fuel_type"] = k
                     fi["states"] = fi["_sp"][k]
                     fi["diesel_mean"] = ok[k]["mean"]
-                    fi["source_url"] = urls[int(k)] if int(k) in urls else urls.get(k)
+                    fi["source_url"] = urls.get(k)
                 fi.pop("_sp", None)
             before = len(caught)
             fi["picked"] = try_pick_diesel(pg)
