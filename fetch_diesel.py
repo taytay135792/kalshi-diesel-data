@@ -28,8 +28,8 @@ YAHOO = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1d&interv
 DISC = "data/discovery"
 
 
-def get_json(url, accept="application/json"):
-    for i in range(6):
+def get_json(url, accept="application/json", tries=6):
+    for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept})
             with urllib.request.urlopen(req, timeout=40) as r:
@@ -65,7 +65,7 @@ def futures_yahoo(sym):
     last = None
     for host in ("query1", "query2"):
         try:
-            d = get_json(YAHOO.replace("query1", host).format(sym=urllib.request.quote(sym)))
+            d = get_json(YAHOO.replace("query1", host).format(sym=urllib.request.quote(sym)), tries=1)
             r = d["chart"]["result"][0]
             meta = r["meta"]
             return {"price": meta.get("regularMarketPrice"),
@@ -77,7 +77,7 @@ def futures_yahoo(sym):
 
 
 def futures_cnbc(sym):
-    d = get_json("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols="
+    d = get_json(tries=2, url="https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols="
                  + urllib.request.quote(sym) + "&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1")
     q = d["FormattedQuoteResult"]["FormattedQuote"][0]
     price = float(str(q.get("last")).replace(",", ""))
