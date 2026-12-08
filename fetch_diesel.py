@@ -106,6 +106,19 @@ def fetch_gasbuddy(errors, discovery_dir):
                     break
                 except Exception:
                     pass
+            # probe the page's own data API for each fuel type (fuel codes are not documented)
+            probes = []
+            for n in range(1, 7):
+                probes.append(f"/api/LiveAvg/?id=500000&countryID=500000&fuelType={n}")
+                probes.append(f"/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType={n}&timeType=1&masterRegionType=6&masterRegionIDForRanking=50000")
+            probes.append("/api/LiveAvg/?id=500000&countryID=500000")
+            res["api_probe"] = pg.evaluate("""async (urls) => {
+                const out = {};
+                for (const u of urls) {
+                    try { const r = await fetch(u, {headers: {"Accept": "application/json"}}); out[u] = r.ok ? await r.json() : ("HTTP " + r.status); }
+                    catch (e) { out[u] = "error " + e; }
+                }
+                return out; }""", probes)
             txt = pg.inner_text("body")
             for m in re.finditer(r"[Dd]iesel[^\n$]{0,60}\$?\s*(\d\.\d{2,3})", txt):
                 res["page_text_matches"].append(m.group(0)[:100])
@@ -131,12 +144,27 @@ def fetch_gasbuddy(errors, discovery_dir):
     return res
 
 
-def fetch_aaa(errors):
-    res = {"url": AAA_URL, "diesel": None, "regular": None}
+def aaa_html():
     try:
         req = urllib.request.Request(AAA_URL, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=40) as r:
-            html = r.read().decode("utf-8", "replace")
+            return r.read().decode("utf-8", "replace"), "urllib"
+    except Exception:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            pg = b.new_page(user_agent=UA)
+            pg.goto(AAA_URL, wait_until="domcontentloaded", timeout=60000)
+            pg.wait_for_timeout(4000)
+            html = pg.content()
+            b.close()
+            return html, "browser"
+
+
+def fetch_aaa(errors):
+    res = {"url": AAA_URL, "diesel": None, "regular": None}
+    try:
+        html, res["via"] = aaa_html()
         # the "Current Avg." row of the national table: Regular, Mid-Grade, Premium, Diesel, E85
         m = re.search(r"Current Avg\.?</td>(.*?)</tr>", html, re.S)
         if m:
@@ -145,6 +173,7 @@ def fetch_aaa(errors):
                 res["regular"], res["diesel"] = float(vals[0]), float(vals[3])
         if res["diesel"] is None:
             errors.append("aaa: national table not found")
+            res["html_head"] = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html))[:800]
     except Exception as e:
         errors.append(f"aaa: {e}")
     return res
