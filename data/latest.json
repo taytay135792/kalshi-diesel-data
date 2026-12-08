@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-08T16:32:37+00:00",
+ "generated_at_utc": "2026-12-08T16:46:19+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC09-T5.490",
@@ -187,11 +187,11 @@
    "ticker": "KXDIESELD-26DEC09-T5.420",
    "event_ticker": "KXDIESELD-26DEC09",
    "floor_strike": 5.42,
-   "yes_bid_dollars": "0.0100",
+   "yes_bid_dollars": "0.0200",
    "yes_ask_dollars": "0.0300",
    "last_price_dollars": "0.0300",
    "volume_fp": "2788.07",
-   "volume_24h_fp": "2694.43",
+   "volume_24h_fp": "2788.07",
    "open_interest_fp": "2787.07",
    "close_time": "2026-12-09T04:59:00Z",
    "open_time": "2026-12-08T13:00:00Z"
@@ -200,11 +200,11 @@
    "ticker": "KXDIESELD-26DEC09-T5.415",
    "event_ticker": "KXDIESELD-26DEC09",
    "floor_strike": 5.415,
-   "yes_bid_dollars": "0.0900",
-   "yes_ask_dollars": "0.1100",
-   "last_price_dollars": "0.1100",
-   "volume_fp": "21827.62",
-   "volume_24h_fp": "21699.14",
+   "yes_bid_dollars": "0.0800",
+   "yes_ask_dollars": "0.1000",
+   "last_price_dollars": "0.0900",
+   "volume_fp": "22044.82",
+   "volume_24h_fp": "21936.82",
    "open_interest_fp": "13735.62",
    "close_time": "2026-12-09T04:59:00Z",
    "open_time": "2026-12-08T13:00:00Z"
@@ -213,11 +213,11 @@
    "ticker": "KXDIESELD-26DEC09-T5.410",
    "event_ticker": "KXDIESELD-26DEC09",
    "floor_strike": 5.41,
-   "yes_bid_dollars": "0.1400",
+   "yes_bid_dollars": "0.1500",
    "yes_ask_dollars": "0.2300",
-   "last_price_dollars": "0.0800",
-   "volume_fp": "5821.34",
-   "volume_24h_fp": "5821.34",
+   "last_price_dollars": "0.1400",
+   "volume_fp": "5936.49",
+   "volume_24h_fp": "5936.49",
    "open_interest_fp": "4707.59",
    "close_time": "2026-12-09T04:59:00Z",
    "open_time": "2026-12-08T13:00:00Z"
@@ -228,10 +228,10 @@
    "floor_strike": 5.405,
    "yes_bid_dollars": "0.8000",
    "yes_ask_dollars": "0.8400",
-   "last_price_dollars": "0.8000",
-   "volume_fp": "4084.97",
-   "volume_24h_fp": "4084.97",
-   "open_interest_fp": "3025.57",
+   "last_price_dollars": "0.8400",
+   "volume_fp": "4471.28",
+   "volume_24h_fp": "4469.28",
+   "open_interest_fp": "3026.57",
    "close_time": "2026-12-09T04:59:00Z",
    "open_time": "2026-12-08T13:00:00Z"
   },
@@ -486,8 +486,8 @@
    "ticker": "KXDIESELW-26DEC14-T5.32",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.32,
-   "yes_bid_dollars": "0.0800",
-   "yes_ask_dollars": "0.0900",
+   "yes_bid_dollars": "0.1000",
+   "yes_ask_dollars": "0.1200",
    "last_price_dollars": "0.0900",
    "volume_fp": "1493.95",
    "volume_24h_fp": "280.98",
@@ -499,8 +499,8 @@
    "ticker": "KXDIESELW-26DEC14-T5.30",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.3,
-   "yes_bid_dollars": "0.1500",
-   "yes_ask_dollars": "0.1600",
+   "yes_bid_dollars": "0.2000",
+   "yes_ask_dollars": "0.2300",
    "last_price_dollars": "0.1600",
    "volume_fp": "4739.66",
    "volume_24h_fp": "439.66",
@@ -512,11 +512,11 @@
    "ticker": "KXDIESELW-26DEC14-T5.28",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.28,
-   "yes_bid_dollars": "0.3200",
-   "yes_ask_dollars": "0.3600",
-   "last_price_dollars": "0.3500",
-   "volume_fp": "2201.48",
-   "volume_24h_fp": "1870.78",
+   "yes_bid_dollars": "0.4600",
+   "yes_ask_dollars": "0.4800",
+   "last_price_dollars": "0.4200",
+   "volume_fp": "2301.48",
+   "volume_24h_fp": "2070.80",
    "open_interest_fp": "1023.15",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -525,11 +525,11 @@
    "ticker": "KXDIESELW-26DEC14-T5.26",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.26,
-   "yes_bid_dollars": "0.6300",
-   "yes_ask_dollars": "0.6600",
-   "last_price_dollars": "0.6500",
-   "volume_fp": "4953.82",
-   "volume_24h_fp": "3737.67",
+   "yes_bid_dollars": "0.7300",
+   "yes_ask_dollars": "0.7400",
+   "last_price_dollars": "0.7200",
+   "volume_fp": "4967.44",
+   "volume_24h_fp": "3851.29",
    "open_interest_fp": "2988.76",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -548,35 +548,310 @@
    "open_time": "2026-12-07T15:10:00Z"
   }
  ],
- "futures": {},
+ "futures": {
+  "ulsd": {
+   "symbol": "@HO.1",
+   "price": 3.3913,
+   "price_time_utc": "2026-12-08T11:39:29.000-0500",
+   "prev_close": "3.3659",
+   "via": "cnbc"
+  },
+  "rbob": {
+   "symbol": "@RB.1",
+   "price": 2.4699,
+   "price_time_utc": "2026-12-08T11:42:21.000-0500",
+   "prev_close": "2.4385",
+   "via": "cnbc"
+  },
+  "wti": {
+   "symbol": "@CL.1",
+   "price": 81.82,
+   "price_time_utc": "2026-12-08T11:45:16.000-0500",
+   "prev_close": "81.59",
+   "via": "cnbc"
+  }
+ },
  "fi_heatmap": {
   "diesel_mean": null,
-  "fuel_types_seen": [
-   "3",
-   "3"
-  ],
+  "fuel_types_seen": [],
   "picked": null,
-  "page_url": "https://fuelinsights.gasbuddy.com/",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 6:13 PM EST 12/06 $3.432 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 2.6 \u00a2 from Yesterday's Avg* of $3.458 Prices are Steady + 0.0 \u00a2 from Last Week's Avg* of $3.432 Prices are Down 59.6 \u00a2 from Last Month's Avg* of $4.028 Prices are Up 49.1 \u00a2 from Last Year's Avg* of $2.941 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.831 to 3.092 3.100 to 3.210 3.212 to 3.398 3.406 to 3.650 3.699 to 5.518 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/06/26 3.457 Lowest Average on This Day 12/06/08 1.721 1 Year Ago 2 Years Ago Current 1",
-  "selects": []
+  "page_url": "https://fuelinsights.gasbuddy.com/"
  },
  "gb_usa": {
   "diesel_values": [],
-  "picked": null,
-  "page_url": "https://www.gasbuddy.com/usa",
+  "picked": " url ?fuel=4",
+  "diesel_mean": null,
+  "page_url": "https://www.gasbuddy.com/usa?fuel=4",
   "title": "US Average Regular Gas Price Comparison by State",
-  "page_text_head": " Find Gas Pay with GasBuddy Gas Tools Plan Your Trip Blog & Podcast PLEASE NOTE THAT WE RECENTLY UPDATED OUR PRIVACY POLICY. YOUR CONTINUED USE OF THE GASBUDDY APP OR WEBSITE INDICATES YOUR CONSENT TO THE MODIFIED PRIVACY POLICY AS WELL AS OUR TERMS OF SERVICE. IF YOU DO NOT AGREE WITH THE REVISED PRIVACY POLICY, PLEASE STOP USING THE GASBUDDY WEBSITE AND MOBILE APPLICATION. IF YOU WOULD LIKE TO REQUEST THAT WE DELETE YOUR INFORMATION OR WISH TO EXERCISE YOUR PRIVACY RIGHTS, PLEASE USE THIS FORM OR CONTACT US AT PRIVACYREQUEST@GASBUDDY.COM. Switch to Average Regular Gas Price Comparison by State Ohio 2.786 -0.003 Oklahoma 2.817 -0.025 Georgia 2.931 -0.015 Arkansas 2.937 -0.008 Texas 2.963 +0.001 Louisiana 3.020 -0.024 South Dakota 3.029 -0.030 Missouri 3.030 -0.020 Kansas 3.072 -0.003 Tennessee 3.075 -0.032 Kentucky 3.084 -0.022 Alabama 3.093 -0.012 North Dakota 3.094 -0.015 Wisconsin 3.096 -0.003 Iowa 3.097 -0.023 South Carolina 3.097 -0.031 Colorado 3.132 -0.012 Mississippi 3.146 -0.018 North Carolina 3.162 +0.003 Nebraska 3.163 -0.030 Minnesota 3.176 -0.011 New Mexico 3.229 -0.023 Montana 3.281 -0.008 Wyoming 3.315 -0.002 West Virginia 3.320 -0.008 Utah 3.321 -0.024 Indiana 3.365 +0.019 Florida 3.366 -0.018 Virginia 3.376 +0.011 Michigan 3.382 +0.019 Delaware 3.390 -0.005 San Juan 3.394 -0.008 Idaho 3.401 -0.022 Maryland 3.412 -0.014 Rhode Island 3.443 -0.021 Massachusetts 3.524 -0.021 New Hampshire 3.546 -0.011 Maine 3.576 -0.008 New Jersey 3.578 -0.010 Connecticut 3.586 ",
+  "switch_html": "<div class=\"row text-right\">\n    <a class=\"country-link\" href=\"/can\" id=\"switchCountries\">Switch to<img src=\"https://images.gasbuddy.com/images/websites/gasbuddy/art/CANflag.png\" alt=\"Canadian Flag icon\"></a>\n</div>",
+  "page_text_head": " Find Gas Pay with GasBuddy Gas Tools Plan Your Trip Blog & Podcast PLEASE NOTE THAT WE RECENTLY UPDATED OUR PRIVACY POLICY. YOUR CONTINUED USE OF THE GASBUDDY APP OR WEBSITE INDICATES YOUR CONSENT TO THE MODIFIED PRIVACY POLICY AS WELL AS OUR TERMS OF SERVICE. IF YOU DO NOT AGREE WITH THE REVISED PRIVACY POLICY, PLEASE STOP USING THE GASBUDDY WEBSITE AND MOBILE APPLICATION. IF YOU WOULD LIKE TO REQUEST THAT WE DELETE YOUR INFORMATION OR WISH TO EXERCISE YOUR PRIVACY RIGHTS, PLEASE USE THIS FORM OR CONTACT US AT PRIVACYREQUEST@GASBUDDY.COM. Switch to Average Regular Gas Price Comparison by State Ohio 2.787 -0.002 Oklahoma 2.815 -0.027 Georgia 2.931 -0.015 Arkansas 2.936 -0.009 Texas 2.963 +0.001 Louisiana 3.020 -0.024 Missouri 3.029 -0.021 South Dakota 3.032 -0.027 Kansas 3.069 -0.006 Tennessee 3.074 -0.033 Kentucky 3.085 -0.021 Alabama 3.094 -0.011 North Dakota 3.094 -0.015 Wisconsin 3.095 -0.004 South Carolina 3.096 -0.032 Iowa 3.097 -0.023 Colorado 3.133 -0.011 Mississippi 3.148 -0.016 Nebraska 3.161 -0.032 North Carolina 3.162 +0.003 Minnesota 3.175 -0.012 New Mexico 3.230 -0.022 Montana 3.281 -0.008 Wyoming 3.311 -0.006 Utah 3.313 -0.032 West Virginia 3.319 -0.009 Florida 3.365 -0.019 Indiana 3.366 +0.020 Virginia 3.375 +0.010 Michigan 3.383 +0.020 Delaware 3.390 -0.005 San Juan 3.393 -0.009 Idaho 3.401 -0.022 Maryland 3.411 -0.015 Rhode Island 3.442 -0.022 Massachusetts 3.523 -0.022 New Hampshire 3.546 -0.011 Maine 3.577 -0.007 New Jersey 3.578 -0.010 Connecticut 3.588 ",
   "links_fuel": [
    "https://fuelinsights.gasbuddy.com/",
    "https://www.gasbuddy.com/account/fuel-log-book",
-   "https://www.gasbuddy.com/go/fueldemand"
-  ]
+   "https://www.gasbuddy.com/go/fueldemand",
+   "https://www.gasbuddy.com/usa?fuel=4#"
+  ],
+  "states": [
+   {
+    "state": "Ohio",
+    "price": 2.787,
+    "change": -0.002
+   },
+   {
+    "state": "Oklahoma",
+    "price": 2.815,
+    "change": -0.027
+   },
+   {
+    "state": "Georgia",
+    "price": 2.931,
+    "change": -0.015
+   },
+   {
+    "state": "Arkansas",
+    "price": 2.936,
+    "change": -0.009
+   },
+   {
+    "state": "Texas",
+    "price": 2.963,
+    "change": 0.001
+   },
+   {
+    "state": "Louisiana",
+    "price": 3.02,
+    "change": -0.024
+   },
+   {
+    "state": "Missouri",
+    "price": 3.029,
+    "change": -0.021
+   },
+   {
+    "state": "South Dakota",
+    "price": 3.032,
+    "change": -0.027
+   },
+   {
+    "state": "Kansas",
+    "price": 3.069,
+    "change": -0.006
+   },
+   {
+    "state": "Tennessee",
+    "price": 3.074,
+    "change": -0.033
+   },
+   {
+    "state": "Kentucky",
+    "price": 3.085,
+    "change": -0.021
+   },
+   {
+    "state": "Alabama",
+    "price": 3.094,
+    "change": -0.011
+   },
+   {
+    "state": "North Dakota",
+    "price": 3.094,
+    "change": -0.015
+   },
+   {
+    "state": "Wisconsin",
+    "price": 3.095,
+    "change": -0.004
+   },
+   {
+    "state": "South Carolina",
+    "price": 3.096,
+    "change": -0.032
+   },
+   {
+    "state": "Iowa",
+    "price": 3.097,
+    "change": -0.023
+   },
+   {
+    "state": "Colorado",
+    "price": 3.133,
+    "change": -0.011
+   },
+   {
+    "state": "Mississippi",
+    "price": 3.148,
+    "change": -0.016
+   },
+   {
+    "state": "Nebraska",
+    "price": 3.161,
+    "change": -0.032
+   },
+   {
+    "state": "North Carolina",
+    "price": 3.162,
+    "change": 0.003
+   },
+   {
+    "state": "Minnesota",
+    "price": 3.175,
+    "change": -0.012
+   },
+   {
+    "state": "New Mexico",
+    "price": 3.23,
+    "change": -0.022
+   },
+   {
+    "state": "Montana",
+    "price": 3.281,
+    "change": -0.008
+   },
+   {
+    "state": "Wyoming",
+    "price": 3.311,
+    "change": -0.006
+   },
+   {
+    "state": "Utah",
+    "price": 3.313,
+    "change": -0.032
+   },
+   {
+    "state": "West Virginia",
+    "price": 3.319,
+    "change": -0.009
+   },
+   {
+    "state": "Florida",
+    "price": 3.365,
+    "change": -0.019
+   },
+   {
+    "state": "Indiana",
+    "price": 3.366,
+    "change": 0.02
+   },
+   {
+    "state": "Virginia",
+    "price": 3.375,
+    "change": 0.01
+   },
+   {
+    "state": "Michigan",
+    "price": 3.383,
+    "change": 0.02
+   },
+   {
+    "state": "Delaware",
+    "price": 3.39,
+    "change": -0.005
+   },
+   {
+    "state": "San Juan",
+    "price": 3.393,
+    "change": -0.009
+   },
+   {
+    "state": "Idaho",
+    "price": 3.401,
+    "change": -0.022
+   },
+   {
+    "state": "Maryland",
+    "price": 3.411,
+    "change": -0.015
+   },
+   {
+    "state": "Rhode Island",
+    "price": 3.442,
+    "change": -0.022
+   },
+   {
+    "state": "Massachusetts",
+    "price": 3.523,
+    "change": -0.022
+   },
+   {
+    "state": "New Hampshire",
+    "price": 3.546,
+    "change": -0.011
+   },
+   {
+    "state": "Maine",
+    "price": 3.577,
+    "change": -0.007
+   },
+   {
+    "state": "New Jersey",
+    "price": 3.578,
+    "change": -0.01
+   },
+   {
+    "state": "Connecticut",
+    "price": 3.588,
+    "change": -0.029
+   },
+   {
+    "state": "Arizona",
+    "price": 3.682,
+    "change": -0.015
+   },
+   {
+    "state": "Vermont",
+    "price": 3.714,
+    "change": -0.012
+   },
+   {
+    "state": "New York",
+    "price": 3.767,
+    "change": -0.015
+   },
+   {
+    "state": "Pennsylvania",
+    "price": 3.811,
+    "change": -0.016
+   },
+   {
+    "state": "Oregon",
+    "price": 3.853,
+    "change": -0.03
+   },
+   {
+    "state": "Washington DC",
+    "price": 3.864,
+    "change": -0.016
+   },
+   {
+    "state": "Alaska",
+    "price": 3.925,
+    "change": -0.054
+   },
+   {
+    "state": "Washington",
+    "price": 4.207,
+    "change": -0.064
+   },
+   {
+    "state": "Nevada",
+    "price": 4.325,
+    "change": -0.024
+   },
+   {
+    "state": "California",
+    "price": 5.197,
+    "change": -0.019
+   },
+   {
+    "state": "Hawaii",
+    "price": 5.476,
+    "change": -0.035
+   }
+  ],
+  "is_diesel": false
  },
  "errors": [
-  "fi: heat map link: Page.click: Timeout 5000ms exceeded.\nCall log:\nwaiting for locator(\"text=/Heat Map/i\")\n  -   locator resolved to 2 eleme",
-  "fi: no diesel state prices (see discovery file)",
-  "futures HO=F: rate limited",
-  "futures RB=F: rate limited",
-  "futures CL=F: rate limited"
+  "fi: Page.evaluate: arg.value.o[0].k: expected string, got number",
+  "fi: no diesel state prices (see discovery file)"
  ]
 }
