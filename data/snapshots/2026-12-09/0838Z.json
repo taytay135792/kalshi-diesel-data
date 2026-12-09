@@ -1,0 +1,588 @@
+{
+ "generated_at_utc": "2026-12-09T08:38:42+00:00",
+ "kalshi": [
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.64",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.64,
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "0.01",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "0.01",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.62",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.62,
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "2000.01",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "2000.01",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.60",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.6,
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "0.01",
+   "volume_24h_fp": "0.01",
+   "open_interest_fp": "0.01",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.58",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.58,
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "0.01",
+   "volume_24h_fp": "0.01",
+   "open_interest_fp": "0.01",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.56",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.56,
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "0.01",
+   "volume_24h_fp": "0.01",
+   "open_interest_fp": "0.01",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.54",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.54,
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "0.01",
+   "volume_24h_fp": "0.01",
+   "open_interest_fp": "0.01",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.52",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.52,
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "0.01",
+   "volume_24h_fp": "0.01",
+   "open_interest_fp": "0.01",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.50",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.5,
+   "yes_bid_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0200",
+   "volume_fp": "1000.00",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "1000.00",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.48",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.48,
+   "yes_bid_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0000",
+   "volume_fp": "0.00",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "0.00",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.46",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.46,
+   "yes_bid_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0000",
+   "volume_fp": "0.00",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "0.00",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.44",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.44,
+   "yes_bid_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0000",
+   "volume_fp": "0.00",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "0.00",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.42",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.42,
+   "yes_bid_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0400",
+   "volume_fp": "1000.00",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "1000.00",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.40",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.4,
+   "yes_bid_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0500",
+   "volume_fp": "1000.00",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "1000.00",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.38",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.38,
+   "yes_bid_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
+   "last_price_dollars": "0.0200",
+   "volume_fp": "1236.02",
+   "volume_24h_fp": "0.00",
+   "open_interest_fp": "1136.02",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.36",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.36,
+   "yes_bid_dollars": "0.0200",
+   "yes_ask_dollars": "0.0300",
+   "last_price_dollars": "0.0300",
+   "volume_fp": "3884.21",
+   "volume_24h_fp": "514.00",
+   "open_interest_fp": "3614.00",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.34",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.34,
+   "yes_bid_dollars": "0.0500",
+   "yes_ask_dollars": "0.0600",
+   "last_price_dollars": "0.0600",
+   "volume_fp": "3432.15",
+   "volume_24h_fp": "0.03",
+   "open_interest_fp": "3419.13",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.32",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.32,
+   "yes_bid_dollars": "0.1000",
+   "yes_ask_dollars": "0.1400",
+   "last_price_dollars": "0.0900",
+   "volume_fp": "1493.95",
+   "volume_24h_fp": "160.01",
+   "open_interest_fp": "1343.97",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.30",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.3,
+   "yes_bid_dollars": "0.1900",
+   "yes_ask_dollars": "0.2200",
+   "last_price_dollars": "0.1900",
+   "volume_fp": "5136.78",
+   "volume_24h_fp": "615.31",
+   "open_interest_fp": "4450.16",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.28",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.28,
+   "yes_bid_dollars": "0.3600",
+   "yes_ask_dollars": "0.3900",
+   "last_price_dollars": "0.3200",
+   "volume_fp": "15001.26",
+   "volume_24h_fp": "14467.56",
+   "open_interest_fp": "12943.15",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.26",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.26,
+   "yes_bid_dollars": "0.7700",
+   "yes_ask_dollars": "0.7900",
+   "last_price_dollars": "0.7800",
+   "volume_fp": "5275.53",
+   "volume_24h_fp": "2327.59",
+   "open_interest_fp": "3148.59",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  },
+  {
+   "ticker": "KXDIESELW-26DEC14-T5.24",
+   "event_ticker": "KXDIESELW-26DEC14",
+   "floor_strike": 5.24,
+   "yes_bid_dollars": "0.9500",
+   "yes_ask_dollars": "0.9600",
+   "last_price_dollars": "0.9500",
+   "volume_fp": "7641.88",
+   "volume_24h_fp": "5565.88",
+   "open_interest_fp": "5597.49",
+   "close_time": "2026-12-14T04:59:00Z",
+   "open_time": "2026-12-07T15:10:00Z"
+  }
+ ],
+ "futures": {
+  "ulsd": {
+   "symbol": "@HO.1",
+   "price": 3.3933,
+   "price_time_utc": "2026-12-09T03:29:02.000-0500",
+   "prev_close": "3.4046",
+   "via": "cnbc"
+  },
+  "wti": {
+   "symbol": "@CL.1",
+   "price": 82.75,
+   "price_time_utc": "2026-12-09T03:29:21.000-0500",
+   "prev_close": "82.29",
+   "via": "cnbc"
+  }
+ },
+ "fi_heatmap": {
+  "diesel_mean": 5.421,
+  "fuel_types_seen": [
+   "3",
+   "3",
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "picked": null,
+  "page_url": "https://fuelinsights.gasbuddy.com/",
+  "by_fuel_type": {
+   "1": {
+    "n": 50,
+    "mean": 5.421
+   },
+   "2": "HTTP 500",
+   "3": {
+    "n": 50,
+    "mean": 3.445
+   },
+   "4": {
+    "n": 100,
+    "mean": 4.433
+   },
+   "5": {
+    "n": 100,
+    "mean": 4.433
+   },
+   "6": "HTTP 500",
+   "7": "HTTP 500",
+   "8": "HTTP 500"
+  },
+  "diesel_fuel_type": "1",
+  "states": [
+   {
+    "state": "Alaska",
+    "price": 5.697,
+    "fuel": 1
+   },
+   {
+    "state": "Alabama",
+    "price": 5.115,
+    "fuel": 1
+   },
+   {
+    "state": "Arkansas",
+    "price": 4.904,
+    "fuel": 1
+   },
+   {
+    "state": "Arizona",
+    "price": 5.682,
+    "fuel": 1
+   },
+   {
+    "state": "California",
+    "price": 7.248,
+    "fuel": 1
+   },
+   {
+    "state": "Colorado",
+    "price": 4.906,
+    "fuel": 1
+   },
+   {
+    "state": "Connecticut",
+    "price": 5.839,
+    "fuel": 1
+   },
+   {
+    "state": "Delaware",
+    "price": 5.566,
+    "fuel": 1
+   },
+   {
+    "state": "Florida",
+    "price": 5.272,
+    "fuel": 1
+   },
+   {
+    "state": "Georgia",
+    "price": 4.972,
+    "fuel": 1
+   },
+   {
+    "state": "Hawaii",
+    "price": 7.169,
+    "fuel": 1
+   },
+   {
+    "state": "Iowa",
+    "price": 4.93,
+    "fuel": 1
+   },
+   {
+    "state": "Idaho",
+    "price": 5.382,
+    "fuel": 1
+   },
+   {
+    "state": "Illinois",
+    "price": 5.448,
+    "fuel": 1
+   },
+   {
+    "state": "Indiana",
+    "price": 5.665,
+    "fuel": 1
+   },
+   {
+    "state": "Kansas",
+    "price": 4.891,
+    "fuel": 1
+   },
+   {
+    "state": "Kentucky",
+    "price": 5.251,
+    "fuel": 1
+   },
+   {
+    "state": "Louisiana",
+    "price": 4.95,
+    "fuel": 1
+   },
+   {
+    "state": "Massachusetts",
+    "price": 5.734,
+    "fuel": 1
+   },
+   {
+    "state": "Maryland",
+    "price": 5.565,
+    "fuel": 1
+   },
+   {
+    "state": "Maine",
+    "price": 5.75,
+    "fuel": 1
+   },
+   {
+    "state": "Michigan",
+    "price": 5.532,
+    "fuel": 1
+   },
+   {
+    "state": "Minnesota",
+    "price": 5.054,
+    "fuel": 1
+   },
+   {
+    "state": "Missouri",
+    "price": 4.996,
+    "fuel": 1
+   },
+   {
+    "state": "Mississippi",
+    "price": 5.004,
+    "fuel": 1
+   },
+   {
+    "state": "Montana",
+    "price": 4.954,
+    "fuel": 1
+   },
+   {
+    "state": "North Carolina",
+    "price": 5.015,
+    "fuel": 1
+   },
+   {
+    "state": "North Dakota",
+    "price": 4.928,
+    "fuel": 1
+   },
+   {
+    "state": "Nebraska",
+    "price": 4.862,
+    "fuel": 1
+   },
+   {
+    "state": "New Hampshire",
+    "price": 5.674,
+    "fuel": 1
+   },
+   {
+    "state": "New Jersey",
+    "price": 5.593,
+    "fuel": 1
+   },
+   {
+    "state": "New Mexico",
+    "price": 4.985,
+    "fuel": 1
+   },
+   {
+    "state": "Nevada",
+    "price": 6.069,
+    "fuel": 1
+   },
+   {
+    "state": "New York",
+    "price": 6.018,
+    "fuel": 1
+   },
+   {
+    "state": "Ohio",
+    "price": 5.253,
+    "fuel": 1
+   },
+   {
+    "state": "Oklahoma",
+    "price": 4.65,
+    "fuel": 1
+   },
+   {
+    "state": "Oregon",
+    "price": 5.928,
+    "fuel": 1
+   },
+   {
+    "state": "Pennsylvania",
+    "price": 6.085,
+    "fuel": 1
+   },
+   {
+    "state": "Rhode Island",
+    "price": 5.555,
+    "fuel": 1
+   },
+   {
+    "state": "South Carolina",
+    "price": 4.933,
+    "fuel": 1
+   },
+   {
+    "state": "South Dakota",
+    "price": 4.819,
+    "fuel": 1
+   },
+   {
+    "state": "Tennessee",
+    "price": 5.134,
+    "fuel": 1
+   },
+   {
+    "state": "Texas",
+    "price": 4.797,
+    "fuel": 1
+   },
+   {
+    "state": "Utah",
+    "price": 5.319,
+    "fuel": 1
+   },
+   {
+    "state": "Virginia",
+    "price": 5.653,
+    "fuel": 1
+   },
+   {
+    "state": "Vermont",
+    "price": 5.68,
+    "fuel": 1
+   },
+   {
+    "state": "Washington",
+    "price": 6.445,
+    "fuel": 1
+   },
+   {
+    "state": "Wisconsin",
+    "price": 5.193,
+    "fuel": 1
+   },
+   {
+    "state": "West Virginia",
+    "price": 5.734,
+    "fuel": 1
+   },
+   {
+    "state": "Wyoming",
+    "price": 5.236,
+    "fuel": 1
+   }
+  ],
+  "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 3:35 AM EST 12/09 $3.454 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: \u00a2 from Yesterday's Avg* of Prices are Down 2.1 \u00a2 from Last Week's Avg* of $3.475 Prices are Down 50.7 \u00a2 from Last Month's Avg* of $3.961 Prices are Up 52.3 \u00a2 from Last Year's Avg* of $2.931 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.817 to 3.082 3.084 to 3.185 3.190 to 3.395 3.427 to 3.669 3.696 to 5.534 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/08/26 3.394 Lowest Average on This Day 12/08/08 1.679 1 Year Ago 2 Years Ago Current 12/1 1/1 2/1 3/1 4/1 5/1 6/1 7/1",
+  "selects": []
+ },
+ "errors": [
+  "futures rbob: futures_yahoo: yahoo: rate limited; futures_cnbc: could not convert string to float: 'None'; futures_stooq: HTTP Error 404: Not Found"
+ ]
+}
