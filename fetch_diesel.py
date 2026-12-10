@@ -6,7 +6,10 @@ Every run writes data/snapshots/YYYY-MM-DD/HHMMZ.json and data/latest.json with:
                plus RBOB gasoline and WTI crude for context
   fi_heatmap   GasBuddy Fuel Insights heat map data for each fuel type; diesel (fuel type 1, the dearest fuel) gives
                state diesel averages and their simple mean
-and appends one line per run to data/diesel_live.csv.
+  aaa          AAA's national average table (gasprices.aaa.com): current, yesterday, week, month and year-ago
+               averages for every fuel, and the "Price as of" date. AAA's diesel average is what Kalshi settles on.
+and appends one line per run to data/diesel_live.csv and data/aaa_diesel.csv, and keeps data/aaa_daily.csv:
+one row per AAA date with the national diesel and regular averages (filled from both "Current" and "Yesterday").
 Pages that draw their numbers with JavaScript are read with a headless browser, the way a person would see them.
 The first runs also save the raw data each page loads (data/discovery/), so the parser can be fixed if a page
 changes. Each source fails on its own; errors are listed in the snapshot. Read-only: no sign-ins, no trading.
@@ -23,6 +26,7 @@ UTC = dt.timezone.utc
 KALSHI = "https://api.elections.kalshi.com/trade-api/v2/markets"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 FI_URL = "https://fuelinsights.gasbuddy.com/"
+AAA_URL = "https://gasprices.aaa.com/"
 YAHOO = "https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1d&interval=5m"
 DISC = "data/discovery"
 
@@ -215,13 +219,111 @@ def fetch_gasbuddy(errors):
     return fi
 
 
+AAA_JS = """() => [...document.querySelectorAll('table')].map(t =>
+    [...t.querySelectorAll('tr')].map(r => [...r.querySelectorAll('th,td')].map(c => c.innerText.trim())))"""
+
+
+def money(x):
+    m = re.search(r"\$?\s*(\d+\.\d+)", x or "")
+    return float(m.group(1)) if m else None
+
+
+def parse_aaa(tables, text):
+    """Find the national averages table: a header row naming Diesel, rows labelled 'Current Avg.' etc."""
+    for rows in tables:
+        hdr = next((r for r in rows if any(re.fullmatch(r"diesel", c, re.I) for c in r)), None)
+        if not hdr:
+            continue
+        cols = [c.strip().lower() for c in hdr]
+        out = {}
+        for r in rows:
+            if not r or r is hdr:
+                continue
+            label = r[0].lower()
+            for key, pat in (("current", "current"), ("yesterday", "yesterday"), ("week_ago", "week"),
+                             ("month_ago", "month"), ("year_ago", "year")):
+                if pat in label:
+                    vals = r[1:] if len(r) == len(cols) else r[-(len(cols) - 1):]
+                    out[key] = {cols[i + 1]: money(v) for i, v in enumerate(vals) if i + 1 < len(cols)}
+        if out.get("current", {}).get("diesel"):
+            m = re.search(r"Price as of\s*(\d{1,2})/(\d{1,2})/(\d{2,4})", text or "")
+            if m:
+                mo, d, y = map(int, m.groups())
+                out["as_of"] = dt.date(y + 2000 if y < 100 else y, mo, d).isoformat()
+            return out
+    return None
+
+
+def fetch_aaa(errors):
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception as e:
+        errors.append(f"aaa: playwright missing: {e}")
+        return None
+    try:
+        with sync_playwright() as p:
+            b = p.chromium.launch()
+            pg = b.new_context(user_agent=UA, viewport={"width": 1366, "height": 900}).new_page()
+            pg.goto(AAA_URL, wait_until="domcontentloaded", timeout=60000)
+            try:
+                pg.wait_for_selector("table", timeout=20000)
+            except Exception:
+                pass
+            pg.wait_for_timeout(2000)
+            tables, text = pg.evaluate(AAA_JS), pg.inner_text("body")
+            res = parse_aaa(tables, text)
+            if not res:
+                os.makedirs(DISC, exist_ok=True)
+                with open(os.path.join(DISC, "aaa_page.json"), "w") as f:
+                    json.dump({"tables": tables, "text": text[:5000], "url": pg.url}, f)
+                errors.append("aaa: national table not found (see data/discovery/aaa_page.json)")
+            b.close()
+            return res
+    except Exception as e:
+        errors.append(f"aaa: {str(e)[:200]}")
+        return None
+
+
+def record_aaa(now, aaa):
+    """One line per run, plus a one-row-per-date history built from Current and Yesterday."""
+    p = "data/aaa_diesel.csv"
+    new = not os.path.exists(p)
+    cur = (aaa or {}).get("current", {})
+    with open(p, "a") as f:
+        if new:
+            f.write("utc,aaa_as_of,diesel,regular,diesel_yesterday\n")
+        f.write(f"{now.isoformat(timespec='seconds')},{(aaa or {}).get('as_of') or ''},{cur.get('diesel') or ''},"
+                f"{cur.get('regular') or ''},{(aaa or {}).get('yesterday', {}).get('diesel') or ''}\n")
+    if not aaa or not aaa.get("as_of"):
+        return
+    hist = "data/aaa_daily.csv"
+    rows = {}
+    if os.path.exists(hist):
+        with open(hist) as f:
+            next(f, None)
+            for line in f:
+                d, dsl, reg, src = (line.rstrip("\n").split(",") + ["", "", ""])[:4]
+                rows[d] = (dsl, reg, src)
+    day = dt.date.fromisoformat(aaa["as_of"])
+    rows[day.isoformat()] = (str(cur.get("diesel") or ""), str(cur.get("regular") or ""), "current")
+    y = aaa.get("yesterday", {})
+    yd = (day - dt.timedelta(days=1)).isoformat()
+    if y.get("diesel") and rows.get(yd, ("", "", ""))[2] != "current":
+        rows[yd] = (str(y.get("diesel")), str(y.get("regular") or ""), "yesterday_row")
+    with open(hist, "w") as f:
+        f.write("date,diesel,regular,source\n")
+        for d in sorted(rows):
+            f.write(f"{d},{','.join(rows[d])}\n")
+
+
 def main():
     now = dt.datetime.now(UTC)
     errors = []
     fi = fetch_gasbuddy(errors)
+    aaa = fetch_aaa(errors)
     snap = {"generated_at_utc": now.isoformat(timespec="seconds"),
             "kalshi": fetch_kalshi(errors), "futures": fetch_futures(errors),
-            "fi_heatmap": fi, "errors": errors}
+            "fi_heatmap": fi, "aaa": aaa, "errors": errors}
     d = f"data/snapshots/{now:%Y-%m-%d}"
     os.makedirs(d, exist_ok=True)
     for p in (f"{d}/{now:%H%M}Z.json", "data/latest.json"):
@@ -234,7 +336,9 @@ def main():
         if new:
             f.write("utc,ulsd_futures,ulsd_time_utc,fi_state_diesel_mean,kalshi_markets\n")
         f.write(f"{now.isoformat(timespec='seconds')},{fu.get('price') or ''},{fu.get('price_time_utc') or ''},{fi['diesel_mean'] or ''},{len(snap['kalshi'])}\n")
-    print(json.dumps({"ulsd": fu.get("price"), "fi_diesel_mean": fi["diesel_mean"], "fi_diesel_fuel_type": fi.get("diesel_fuel_type"),
+    record_aaa(now, aaa)
+    print(json.dumps({"aaa_diesel": (aaa or {}).get("current", {}).get("diesel"), "aaa_as_of": (aaa or {}).get("as_of"),
+                      "ulsd": fu.get("price"), "fi_diesel_mean": fi["diesel_mean"], "fi_diesel_fuel_type": fi.get("diesel_fuel_type"),
                       "kalshi_markets": len(snap["kalshi"]), "errors": errors}, indent=1))
 
 
