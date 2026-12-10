@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10T19:38:29+00:00",
+ "generated_at_utc": "2026-12-10T19:53:28+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC11-T5.425",
@@ -175,7 +175,7 @@
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.36,
    "yes_bid_dollars": "0.0000",
-   "yes_ask_dollars": "0.0100",
+   "yes_ask_dollars": "0.0200",
    "last_price_dollars": "0.0000",
    "volume_fp": "0.00",
    "volume_24h_fp": "0.00",
@@ -226,11 +226,11 @@
    "ticker": "KXDIESELD-26DEC11-T5.340",
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.34,
-   "yes_bid_dollars": "0.0600",
-   "yes_ask_dollars": "0.1000",
+   "yes_bid_dollars": "0.1000",
+   "yes_ask_dollars": "0.1400",
    "last_price_dollars": "0.0900",
    "volume_fp": "18039.00",
-   "volume_24h_fp": "14977.31",
+   "volume_24h_fp": "18039.00",
    "open_interest_fp": "12199.25",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
@@ -240,10 +240,10 @@
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.335,
    "yes_bid_dollars": "0.8100",
-   "yes_ask_dollars": "0.8400",
+   "yes_ask_dollars": "0.8200",
    "last_price_dollars": "0.8000",
    "volume_fp": "23955.50",
-   "volume_24h_fp": "23952.29",
+   "volume_24h_fp": "23955.50",
    "open_interest_fp": "13431.93",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
@@ -503,7 +503,7 @@
    "yes_ask_dollars": "0.0200",
    "last_price_dollars": "0.0700",
    "volume_fp": "12487.65",
-   "volume_24h_fp": "6000.00",
+   "volume_24h_fp": "4000.00",
    "open_interest_fp": "11295.08",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -541,9 +541,9 @@
    "yes_bid_dollars": "0.6500",
    "yes_ask_dollars": "0.6900",
    "last_price_dollars": "0.6900",
-   "volume_fp": "29054.40",
-   "volume_24h_fp": "15162.38",
-   "open_interest_fp": "19277.79",
+   "volume_fp": "29055.40",
+   "volume_24h_fp": "15065.38",
+   "open_interest_fp": "19278.79",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
   }
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.3485,
-   "price_time_utc": "2026-12-10T14:28:56.000-0500",
+   "price": 3.3371,
+   "price_time_utc": "2026-12-10T14:43:37.000-0500",
    "prev_close": "3.3687",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.4778,
-   "price_time_utc": "2026-12-10T14:28:59.000-0500",
+   "price": 2.4722,
+   "price_time_utc": "2026-12-10T14:43:59.000-0500",
    "prev_close": "2.4896",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 81.91,
-   "price_time_utc": "2026-12-10T14:29:18.000-0500",
+   "price": 81.64,
+   "price_time_utc": "2026-12-10T14:44:15.000-0500",
    "prev_close": "82.01",
    "via": "cnbc"
   }
@@ -859,7 +859,7 @@
    }
   ],
   "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 2:35 PM EST 12/10 $3.457 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Steady - 0.1 \u00a2 from Yesterday's Avg* of $3.458 Prices are Down 2.9 \u00a2 from Last Week's Avg* of $3.486 Prices are Down 48.5 \u00a2 from Last Month's Avg* of $3.942 Prices are Up 53.8 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.848 to 3.031 3.066 to 3.166 3.216 to 3.407 3.421 to 3.647 3.665 to 5.529 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/10/26 3.461 Lowest Average on This Day 12/10/08 1.652 1 Year Ago 2 Years Ago Current 1",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 2:50 PM EST 12/10 $3.454 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Steady - 0.4 \u00a2 from Yesterday's Avg* of $3.458 Prices are Down 3.2 \u00a2 from Last Week's Avg* of $3.486 Prices are Down 48.8 \u00a2 from Last Month's Avg* of $3.942 Prices are Up 53.5 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.848 to 3.031 3.066 to 3.166 3.216 to 3.407 3.421 to 3.647 3.665 to 5.529 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/10/26 3.461 Lowest Average on This Day 12/10/08 1.652 1 Year Ago 2 Years Ago Current 1",
   "selects": []
  },
  "last_settlement": {
