@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10T10:07:49+00:00",
+ "generated_at_utc": "2026-12-10T12:10:33+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELW-26DEC14-T5.64",
@@ -252,11 +252,11 @@
    "ticker": "KXDIESELW-26DEC14-T5.26",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.26,
-   "yes_bid_dollars": "0.1600",
-   "yes_ask_dollars": "0.1900",
+   "yes_bid_dollars": "0.1100",
+   "yes_ask_dollars": "0.1400",
    "last_price_dollars": "0.1600",
    "volume_fp": "27241.49",
-   "volume_24h_fp": "21558.40",
+   "volume_24h_fp": "21557.40",
    "open_interest_fp": "20376.80",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -265,8 +265,8 @@
    "ticker": "KXDIESELW-26DEC14-T5.24",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.24,
-   "yes_bid_dollars": "0.6400",
-   "yes_ask_dollars": "0.6700",
+   "yes_bid_dollars": "0.6200",
+   "yes_ask_dollars": "0.6500",
    "last_price_dollars": "0.6100",
    "volume_fp": "18567.22",
    "volume_24h_fp": "10875.44",
@@ -278,28 +278,28 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.3777,
-   "price_time_utc": "2026-12-10T04:58:15.000-0500",
+   "price": 3.352,
+   "price_time_utc": "2026-12-10T07:00:50.000-0500",
    "prev_close": "3.3687",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.4822,
-   "price_time_utc": "2026-12-10T04:58:20.000-0500",
+   "price": 2.4852,
+   "price_time_utc": "2026-12-10T07:00:58.000-0500",
    "prev_close": "2.4896",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 82.27,
-   "price_time_utc": "2026-12-10T04:58:29.000-0500",
+   "price": 82.4,
+   "price_time_utc": "2026-12-10T07:01:05.000-0500",
    "prev_close": "82.01",
    "via": "cnbc"
   }
  },
  "fi_heatmap": {
-  "diesel_mean": 5.407,
+  "diesel_mean": 5.367,
   "fuel_types_seen": [
    "3",
    "3",
@@ -313,20 +313,20 @@
   "by_fuel_type": {
    "1": {
     "n": 50,
-    "mean": 5.407
+    "mean": 5.367
    },
    "2": "HTTP 500",
    "3": {
     "n": 50,
-    "mean": 3.44
+    "mean": 3.437
    },
    "4": {
     "n": 100,
-    "mean": 4.423
+    "mean": 4.402
    },
    "5": {
     "n": 100,
-    "mean": 4.423
+    "mean": 4.402
    },
    "6": "HTTP 500",
    "7": "HTTP 500",
@@ -336,257 +336,257 @@
   "states": [
    {
     "state": "Alaska",
-    "price": 5.673,
+    "price": 5.618,
     "fuel": 1
    },
    {
     "state": "Alabama",
-    "price": 5.077,
+    "price": 5.035,
     "fuel": 1
    },
    {
     "state": "Arkansas",
-    "price": 4.882,
+    "price": 4.818,
     "fuel": 1
    },
    {
     "state": "Arizona",
-    "price": 5.662,
+    "price": 5.602,
     "fuel": 1
    },
    {
     "state": "California",
-    "price": 7.255,
+    "price": 7.214,
     "fuel": 1
    },
    {
     "state": "Colorado",
-    "price": 4.874,
+    "price": 4.811,
     "fuel": 1
    },
    {
     "state": "Connecticut",
-    "price": 5.849,
+    "price": 5.805,
     "fuel": 1
    },
    {
     "state": "Delaware",
-    "price": 5.566,
+    "price": 5.568,
     "fuel": 1
    },
    {
     "state": "Florida",
-    "price": 5.273,
+    "price": 5.251,
     "fuel": 1
    },
    {
     "state": "Georgia",
-    "price": 4.956,
+    "price": 4.92,
     "fuel": 1
    },
    {
     "state": "Hawaii",
-    "price": 7.114,
+    "price": 7.17,
     "fuel": 1
    },
    {
     "state": "Iowa",
-    "price": 4.896,
+    "price": 4.82,
     "fuel": 1
    },
    {
     "state": "Idaho",
-    "price": 5.35,
+    "price": 5.34,
     "fuel": 1
    },
    {
     "state": "Illinois",
-    "price": 5.453,
+    "price": 5.414,
     "fuel": 1
    },
    {
     "state": "Indiana",
-    "price": 5.643,
+    "price": 5.615,
     "fuel": 1
    },
    {
     "state": "Kansas",
-    "price": 4.83,
+    "price": 4.777,
     "fuel": 1
    },
    {
     "state": "Kentucky",
-    "price": 5.222,
+    "price": 5.19,
     "fuel": 1
    },
    {
     "state": "Louisiana",
-    "price": 4.94,
+    "price": 4.883,
     "fuel": 1
    },
    {
     "state": "Massachusetts",
-    "price": 5.714,
+    "price": 5.679,
     "fuel": 1
    },
    {
     "state": "Maryland",
-    "price": 5.575,
+    "price": 5.555,
     "fuel": 1
    },
    {
     "state": "Maine",
-    "price": 5.746,
+    "price": 5.723,
     "fuel": 1
    },
    {
     "state": "Michigan",
-    "price": 5.517,
+    "price": 5.488,
     "fuel": 1
    },
    {
     "state": "Minnesota",
-    "price": 5.061,
+    "price": 5.015,
     "fuel": 1
    },
    {
     "state": "Missouri",
-    "price": 4.967,
+    "price": 4.902,
     "fuel": 1
    },
    {
     "state": "Mississippi",
-    "price": 5.004,
+    "price": 4.936,
     "fuel": 1
    },
    {
     "state": "Montana",
-    "price": 4.834,
+    "price": 4.751,
     "fuel": 1
    },
    {
     "state": "North Carolina",
-    "price": 5.016,
+    "price": 4.998,
     "fuel": 1
    },
    {
     "state": "North Dakota",
-    "price": 4.957,
+    "price": 4.853,
     "fuel": 1
    },
    {
     "state": "Nebraska",
-    "price": 4.872,
+    "price": 4.814,
     "fuel": 1
    },
    {
     "state": "New Hampshire",
-    "price": 5.68,
+    "price": 5.663,
     "fuel": 1
    },
    {
     "state": "New Jersey",
-    "price": 5.608,
+    "price": 5.568,
     "fuel": 1
    },
    {
     "state": "New Mexico",
-    "price": 5.009,
+    "price": 4.947,
     "fuel": 1
    },
    {
     "state": "Nevada",
-    "price": 6.15,
+    "price": 6.131,
     "fuel": 1
    },
    {
     "state": "New York",
-    "price": 6.003,
+    "price": 5.969,
     "fuel": 1
    },
    {
     "state": "Ohio",
-    "price": 5.252,
+    "price": 5.222,
     "fuel": 1
    },
    {
     "state": "Oklahoma",
-    "price": 4.616,
+    "price": 4.524,
     "fuel": 1
    },
    {
     "state": "Oregon",
-    "price": 5.918,
+    "price": 5.861,
     "fuel": 1
    },
    {
     "state": "Pennsylvania",
-    "price": 6.076,
+    "price": 6.043,
     "fuel": 1
    },
    {
     "state": "Rhode Island",
-    "price": 5.505,
+    "price": 5.492,
     "fuel": 1
    },
    {
     "state": "South Carolina",
-    "price": 4.948,
+    "price": 4.906,
     "fuel": 1
    },
    {
     "state": "South Dakota",
-    "price": 4.812,
+    "price": 4.747,
     "fuel": 1
    },
    {
     "state": "Tennessee",
-    "price": 5.127,
+    "price": 5.088,
     "fuel": 1
    },
    {
     "state": "Texas",
-    "price": 4.78,
+    "price": 4.722,
     "fuel": 1
    },
    {
     "state": "Utah",
-    "price": 5.275,
+    "price": 5.253,
     "fuel": 1
    },
    {
     "state": "Virginia",
-    "price": 5.639,
+    "price": 5.623,
     "fuel": 1
    },
    {
     "state": "Vermont",
-    "price": 5.657,
+    "price": 5.662,
     "fuel": 1
    },
    {
     "state": "Washington",
-    "price": 6.394,
+    "price": 6.348,
     "fuel": 1
    },
    {
     "state": "Wisconsin",
-    "price": 5.16,
+    "price": 5.124,
     "fuel": 1
    },
    {
     "state": "West Virginia",
-    "price": 5.724,
+    "price": 5.693,
     "fuel": 1
    },
    {
     "state": "Wyoming",
-    "price": 5.215,
+    "price": 5.222,
     "fuel": 1
    }
   ],
   "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 5:05 AM EST 12/10 $3.461 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Up 1.0 \u00a2 from Yesterday's Avg* of $3.451 Prices are Down 2.8 \u00a2 from Last Week's Avg* of $3.489 Prices are Down 51.2 \u00a2 from Last Month's Avg* of $3.973 Prices are Up 53.8 \u00a2 from Last Year's Avg* of $2.923 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.873 to 3.062 3.077 to 3.155 3.209 to 3.407 3.421 to 3.652 3.680 to 5.560 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/09/26 3.452 Lowest Average on This Day 12/09/08 1.671 1 Year Ago 2 Years Ago Current 12/1 1/",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 7:10 AM EST 12/10 $3.462 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Steady + 0.4 \u00a2 from Yesterday's Avg* of $3.458 Prices are Down 2.4 \u00a2 from Last Week's Avg* of $3.486 Prices are Down 48.0 \u00a2 from Last Month's Avg* of $3.942 Prices are Up 54.3 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.858 to 3.050 3.074 to 3.149 3.209 to 3.406 3.421 to 3.652 3.670 to 5.564 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/10/26 3.461 Lowest Average on This Day 12/10/08 1.652 1 Year Ago 2 Years Ago Current 1",
   "selects": []
  },
  "errors": []
