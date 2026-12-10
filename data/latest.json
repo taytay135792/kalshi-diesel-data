@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10T17:08:28+00:00",
+ "generated_at_utc": "2026-12-10T17:23:28+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC11-T5.425",
@@ -200,7 +200,7 @@
    "ticker": "KXDIESELD-26DEC11-T5.350",
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.35,
-   "yes_bid_dollars": "0.0100",
+   "yes_bid_dollars": "0.0000",
    "yes_ask_dollars": "0.0200",
    "last_price_dollars": "0.0400",
    "volume_fp": "5292.00",
@@ -216,9 +216,9 @@
    "yes_bid_dollars": "0.0400",
    "yes_ask_dollars": "0.0500",
    "last_price_dollars": "0.0500",
-   "volume_fp": "5391.14",
-   "volume_24h_fp": "5391.14",
-   "open_interest_fp": "4339.14",
+   "volume_fp": "5616.41",
+   "volume_24h_fp": "5616.41",
+   "open_interest_fp": "4395.39",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
   },
@@ -226,11 +226,11 @@
    "ticker": "KXDIESELD-26DEC11-T5.340",
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.34,
-   "yes_bid_dollars": "0.2000",
+   "yes_bid_dollars": "0.2100",
    "yes_ask_dollars": "0.2400",
    "last_price_dollars": "0.2000",
    "volume_fp": "9783.10",
-   "volume_24h_fp": "9724.94",
+   "volume_24h_fp": "9783.10",
    "open_interest_fp": "5021.26",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
@@ -239,12 +239,12 @@
    "ticker": "KXDIESELD-26DEC11-T5.335",
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.335,
-   "yes_bid_dollars": "0.7800",
-   "yes_ask_dollars": "0.9600",
-   "last_price_dollars": "0.8500",
-   "volume_fp": "14607.78",
-   "volume_24h_fp": "12337.81",
-   "open_interest_fp": "9338.78",
+   "yes_bid_dollars": "0.8200",
+   "yes_ask_dollars": "0.8900",
+   "last_price_dollars": "0.8700",
+   "volume_fp": "17772.78",
+   "volume_24h_fp": "17772.78",
+   "open_interest_fp": "9346.78",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
   },
@@ -256,7 +256,7 @@
    "yes_ask_dollars": "0.9600",
    "last_price_dollars": "0.9600",
    "volume_fp": "7376.46",
-   "volume_24h_fp": "7351.46",
+   "volume_24h_fp": "7376.46",
    "open_interest_fp": "5874.46",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
@@ -265,7 +265,7 @@
    "ticker": "KXDIESELD-26DEC11-T5.325",
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.325,
-   "yes_bid_dollars": "0.9900",
+   "yes_bid_dollars": "0.9800",
    "yes_ask_dollars": "1.0000",
    "last_price_dollars": "0.9900",
    "volume_fp": "3000.00",
@@ -515,8 +515,8 @@
    "yes_bid_dollars": "0.0100",
    "yes_ask_dollars": "0.0200",
    "last_price_dollars": "0.0200",
-   "volume_fp": "21998.72",
-   "volume_24h_fp": "3872.81",
+   "volume_fp": "22045.51",
+   "volume_24h_fp": "3919.60",
    "open_interest_fp": "17215.12",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -539,7 +539,7 @@
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.24,
    "yes_bid_dollars": "0.6200",
-   "yes_ask_dollars": "0.6500",
+   "yes_ask_dollars": "0.6300",
    "last_price_dollars": "0.7000",
    "volume_fp": "21632.59",
    "volume_24h_fp": "11786.40",
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.3597,
-   "price_time_utc": "2026-12-10T11:58:38.000-0500",
+   "price": 3.3714,
+   "price_time_utc": "2026-12-10T12:13:40.000-0500",
    "prev_close": "3.3687",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.486,
-   "price_time_utc": "2026-12-10T11:59:00.000-0500",
+   "price": 2.4961,
+   "price_time_utc": "2026-12-10T12:13:50.000-0500",
    "prev_close": "2.4896",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 81.77,
-   "price_time_utc": "2026-12-10T11:59:08.000-0500",
+   "price": 82.04,
+   "price_time_utc": "2026-12-10T12:14:03.000-0500",
    "prev_close": "82.01",
    "via": "cnbc"
   }
@@ -859,7 +859,7 @@
    }
   ],
   "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 12:05 PM EST 12/10 $3.464 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Up 0.6 \u00a2 from Yesterday's Avg* of $3.458 Prices are Down 2.2 \u00a2 from Last Week's Avg* of $3.486 Prices are Down 47.8 \u00a2 from Last Month's Avg* of $3.942 Prices are Up 54.5 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.845 to 3.033 3.069 to 3.160 3.214 to 3.411 3.423 to 3.648 3.665 to 5.545 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/10/26 3.461 Lowest Average on This Day 12/10/08 1.652 1 Year Ago 2 Years Ago Current 12/1 1",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 12:20 PM EST 12/10 $3.463 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Up 0.5 \u00a2 from Yesterday's Avg* of $3.458 Prices are Down 2.3 \u00a2 from Last Week's Avg* of $3.486 Prices are Down 47.9 \u00a2 from Last Month's Avg* of $3.942 Prices are Up 54.4 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.845 to 3.033 3.067 to 3.160 3.215 to 3.411 3.422 to 3.647 3.663 to 5.550 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/10/26 3.461 Lowest Average on This Day 12/10/08 1.652 1 Year Ago 2 Years Ago Current 12/1 1",
   "selects": []
  },
  "last_settlement": {
