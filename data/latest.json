@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10T21:47:23+00:00",
+ "generated_at_utc": "2026-12-10T21:48:12+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC11-T5.425",
@@ -565,8 +565,8 @@
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 81.44,
-   "price_time_utc": "2026-12-10T16:38:00.000-0500",
+   "price": 81.43,
+   "price_time_utc": "2026-12-10T16:38:48.000-0500",
    "prev_close": "82.01",
    "via": "cnbc"
   }
