@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-10T21:38:28+00:00",
+ "generated_at_utc": "2026-12-10T21:39:17+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC11-T5.425",
@@ -188,7 +188,7 @@
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.355,
    "yes_bid_dollars": "0.0000",
-   "yes_ask_dollars": "0.0200",
+   "yes_ask_dollars": "0.0100",
    "last_price_dollars": "0.0100",
    "volume_fp": "2732.00",
    "volume_24h_fp": "2732.00",
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.337,
-   "price_time_utc": "2026-12-10T16:28:22.000-0500",
+   "price": 3.336,
+   "price_time_utc": "2026-12-10T16:29:30.000-0500",
    "prev_close": "3.3687",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.4697,
-   "price_time_utc": "2026-12-10T16:28:43.000-0500",
+   "price": 2.47,
+   "price_time_utc": "2026-12-10T16:29:46.000-0500",
    "prev_close": "2.4896",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 81.48,
-   "price_time_utc": "2026-12-10T16:29:00.000-0500",
+   "price": 81.47,
+   "price_time_utc": "2026-12-10T16:29:57.000-0500",
    "prev_close": "82.01",
    "via": "cnbc"
   }
