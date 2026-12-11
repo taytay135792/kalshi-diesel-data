@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T03:21:09+00:00",
+ "generated_at_utc": "2026-12-11T03:21:55+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC11-T5.425",
@@ -226,11 +226,11 @@
    "ticker": "KXDIESELD-26DEC11-T5.340",
    "event_ticker": "KXDIESELD-26DEC11",
    "floor_strike": 5.34,
-   "yes_bid_dollars": "0.0300",
-   "yes_ask_dollars": "0.0400",
+   "yes_bid_dollars": "0.0200",
+   "yes_ask_dollars": "0.0300",
    "last_price_dollars": "0.0400",
    "volume_fp": "29413.54",
-   "volume_24h_fp": "29207.41",
+   "volume_24h_fp": "29413.54",
    "open_interest_fp": "16688.05",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
@@ -241,9 +241,9 @@
    "floor_strike": 5.335,
    "yes_bid_dollars": "0.9000",
    "yes_ask_dollars": "0.9100",
-   "last_price_dollars": "0.9000",
-   "volume_fp": "34358.41",
-   "volume_24h_fp": "34333.41",
+   "last_price_dollars": "0.9100",
+   "volume_fp": "34364.41",
+   "volume_24h_fp": "34358.41",
    "open_interest_fp": "22694.85",
    "close_time": "2026-12-11T04:59:00Z",
    "open_time": "2026-12-10T13:00:00Z"
@@ -529,7 +529,7 @@
    "yes_ask_dollars": "0.1300",
    "last_price_dollars": "0.1400",
    "volume_fp": "29408.22",
-   "volume_24h_fp": "1672.25",
+   "volume_24h_fp": "2806.51",
    "open_interest_fp": "20387.80",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -541,9 +541,9 @@
    "yes_bid_dollars": "0.6200",
    "yes_ask_dollars": "0.6300",
    "last_price_dollars": "0.6300",
-   "volume_fp": "31241.40",
+   "volume_fp": "31246.04",
    "volume_24h_fp": "12903.37",
-   "open_interest_fp": "21437.79",
+   "open_interest_fp": "21442.43",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
   }
@@ -558,15 +558,15 @@
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.435,
-   "price_time_utc": "2026-12-10T22:11:33.000-0500",
+   "price": 2.4348,
+   "price_time_utc": "2026-12-10T22:11:58.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 80.1,
-   "price_time_utc": "2026-12-10T22:11:45.000-0500",
+   "price": 80.12,
+   "price_time_utc": "2026-12-10T22:12:31.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
