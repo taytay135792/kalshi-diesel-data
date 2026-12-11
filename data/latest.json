@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T09:00:09+00:00",
+ "generated_at_utc": "2026-12-11T09:00:56+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELW-26DEC14-T5.64",
@@ -285,15 +285,15 @@
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.3955,
-   "price_time_utc": "2026-12-11T03:50:40.000-0500",
+   "price": 2.3963,
+   "price_time_utc": "2026-12-11T03:51:23.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 77.91,
-   "price_time_utc": "2026-12-11T03:50:44.000-0500",
+   "price": 77.93,
+   "price_time_utc": "2026-12-11T03:51:29.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
