@@ -48,5 +48,6 @@ jobs:
               for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break; sleep 5; done
             fi
             WAIT=$((900 - (SECONDS - START)))
-            [ $WAIT -gt 0 ] && [ $((SECONDS + WAIT)) -lt $END ] && sleep $WAIT || true
+            [ $((SECONDS + WAIT)) -ge $END ] && break     # not enough time for another full cycle
+            [ $WAIT -gt 0 ] && sleep $WAIT
           done
