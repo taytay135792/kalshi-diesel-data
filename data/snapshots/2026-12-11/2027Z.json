@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T20:27:06+00:00",
+ "generated_at_utc": "2026-12-11T20:27:52+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC12-T5.390",
@@ -239,8 +239,8 @@
    "ticker": "KXDIESELD-26DEC12-T5.300",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.3,
-   "yes_bid_dollars": "0.1600",
-   "yes_ask_dollars": "0.2200",
+   "yes_bid_dollars": "0.1700",
+   "yes_ask_dollars": "0.2300",
    "last_price_dollars": "0.1900",
    "volume_fp": "21490.44",
    "volume_24h_fp": "19450.58",
@@ -558,15 +558,15 @@
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.3448,
-   "price_time_utc": "2026-12-11T15:17:24.000-0500",
+   "price": 2.3443,
+   "price_time_utc": "2026-12-11T15:17:46.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 76.9,
-   "price_time_utc": "2026-12-11T15:17:46.000-0500",
+   "price": 76.89,
+   "price_time_utc": "2026-12-11T15:18:32.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
