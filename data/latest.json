@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T17:24:45+00:00",
+ "generated_at_utc": "2026-12-11T17:39:44+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC12-T5.390",
@@ -226,12 +226,12 @@
    "ticker": "KXDIESELD-26DEC12-T5.305",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.305,
-   "yes_bid_dollars": "0.0000",
+   "yes_bid_dollars": "0.0100",
    "yes_ask_dollars": "0.0200",
-   "last_price_dollars": "0.0500",
-   "volume_fp": "16062.07",
+   "last_price_dollars": "0.0200",
+   "volume_fp": "17057.07",
    "volume_24h_fp": "16062.07",
-   "open_interest_fp": "12051.06",
+   "open_interest_fp": "11056.06",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
   },
@@ -239,12 +239,12 @@
    "ticker": "KXDIESELD-26DEC12-T5.300",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.3,
-   "yes_bid_dollars": "0.0500",
-   "yes_ask_dollars": "0.0700",
-   "last_price_dollars": "0.0700",
-   "volume_fp": "8873.23",
-   "volume_24h_fp": "8872.73",
-   "open_interest_fp": "5423.29",
+   "yes_bid_dollars": "0.1900",
+   "yes_ask_dollars": "0.2100",
+   "last_price_dollars": "0.2000",
+   "volume_fp": "15138.23",
+   "volume_24h_fp": "9025.23",
+   "open_interest_fp": "11406.79",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
   },
@@ -252,10 +252,10 @@
    "ticker": "KXDIESELD-26DEC12-T5.295",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.295,
-   "yes_bid_dollars": "0.8800",
-   "yes_ask_dollars": "0.9000",
-   "last_price_dollars": "0.8700",
-   "volume_fp": "14901.94",
+   "yes_bid_dollars": "0.9200",
+   "yes_ask_dollars": "0.9300",
+   "last_price_dollars": "0.9100",
+   "volume_fp": "14927.05",
    "volume_24h_fp": "14901.94",
    "open_interest_fp": "10800.19",
    "close_time": "2026-12-12T04:59:00Z",
@@ -525,11 +525,11 @@
    "ticker": "KXDIESELW-26DEC14-T5.26",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.26,
-   "yes_bid_dollars": "0.0600",
-   "yes_ask_dollars": "0.0700",
+   "yes_bid_dollars": "0.0700",
+   "yes_ask_dollars": "0.0800",
    "last_price_dollars": "0.0800",
    "volume_fp": "31717.29",
-   "volume_24h_fp": "4474.51",
+   "volume_24h_fp": "4466.76",
    "open_interest_fp": "21480.45",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -538,12 +538,12 @@
    "ticker": "KXDIESELW-26DEC14-T5.24",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.24,
-   "yes_bid_dollars": "0.7300",
-   "yes_ask_dollars": "0.7800",
-   "last_price_dollars": "0.7100",
-   "volume_fp": "48130.85",
-   "volume_24h_fp": "26498.26",
-   "open_interest_fp": "32905.37",
+   "yes_bid_dollars": "0.7500",
+   "yes_ask_dollars": "0.8600",
+   "last_price_dollars": "0.8200",
+   "volume_fp": "48146.85",
+   "volume_24h_fp": "26514.26",
+   "open_interest_fp": "32906.37",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
   }
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.2372,
-   "price_time_utc": "2026-12-11T12:15:04.000-0500",
+   "price": 3.234,
+   "price_time_utc": "2026-12-11T12:30:05.000-0500",
    "prev_close": "3.3501",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.3661,
-   "price_time_utc": "2026-12-11T12:15:04.000-0500",
+   "price": 2.3602,
+   "price_time_utc": "2026-12-11T12:30:15.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 77.18,
-   "price_time_utc": "2026-12-11T12:15:22.000-0500",
+   "price": 77.11,
+   "price_time_utc": "2026-12-11T12:30:18.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
@@ -859,7 +859,7 @@
    }
   ],
   "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 12:20 PM EST 12/11 $3.447 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 0.6 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 2.1 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 43.3 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 52.8 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.837 to 3.035 3.070 to 3.159 3.220 to 3.404 3.407 to 3.628 3.630 to 5.494 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 12:35 PM EST 12/11 $3.444 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 0.9 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 2.4 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 43.6 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 52.5 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.837 to 3.037 3.069 to 3.159 3.218 to 3.403 3.406 to 3.626 3.629 to 5.512 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1",
   "selects": []
  },
  "last_settlement": {
