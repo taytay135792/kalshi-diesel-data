@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T09:06:18+00:00",
+ "generated_at_utc": "2026-12-11T09:07:05+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELW-26DEC14-T5.64",
@@ -252,8 +252,8 @@
    "ticker": "KXDIESELW-26DEC14-T5.26",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.26,
-   "yes_bid_dollars": "0.1000",
-   "yes_ask_dollars": "0.1300",
+   "yes_bid_dollars": "0.1100",
+   "yes_ask_dollars": "0.1400",
    "last_price_dollars": "0.1300",
    "volume_fp": "29844.20",
    "volume_24h_fp": "2627.71",
@@ -265,12 +265,12 @@
    "ticker": "KXDIESELW-26DEC14-T5.24",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.24,
-   "yes_bid_dollars": "0.6900",
-   "yes_ask_dollars": "0.7200",
-   "last_price_dollars": "0.6400",
-   "volume_fp": "33402.74",
+   "yes_bid_dollars": "0.7800",
+   "yes_ask_dollars": "0.8000",
+   "last_price_dollars": "0.7500",
+   "volume_fp": "33407.19",
    "volume_24h_fp": "14942.52",
-   "open_interest_fp": "23585.63",
+   "open_interest_fp": "23581.18",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
   }
@@ -278,22 +278,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.3044,
-   "price_time_utc": "2026-12-11T03:56:43.000-0500",
+   "price": 3.3079,
+   "price_time_utc": "2026-12-11T03:57:10.000-0500",
    "prev_close": "3.3501",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.4062,
-   "price_time_utc": "2026-12-11T03:56:39.000-0500",
+   "price": 2.4118,
+   "price_time_utc": "2026-12-11T03:57:35.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 78.23,
-   "price_time_utc": "2026-12-11T03:56:54.000-0500",
+   "price": 78.4,
+   "price_time_utc": "2026-12-11T03:57:48.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
