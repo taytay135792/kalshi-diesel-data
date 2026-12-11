@@ -10,6 +10,9 @@ Every run writes data/snapshots/YYYY-MM-DD/HHMMZ.json and data/latest.json with:
 and appends one line per run to data/diesel_live.csv. It also rewrites data/aaa_daily.csv: every settled daily and
 weekly diesel event with the AAA national diesel average Kalshi settled it on (the market's expiration_value).
 AAA's own site blocks automated readers with a bot check, so AAA is not read directly.
+Each run also calls paper_diesel_weekly.py, the paper market-making test on the WEEKLY diesel market
+(results in data/paper_weekly/). The daily diesel market is not traded: it is priced to within a fraction
+of a cent of the next settlement from the moment it opens.
 Pages that draw their numbers with JavaScript are read with a headless browser, the way a person would see them.
 The first runs also save the raw data each page loads (data/discovery/), so the parser can be fixed if a page
 changes. Each source fails on its own; errors are listed in the snapshot. Read-only: no sign-ins, no trading.
@@ -272,7 +275,13 @@ def main():
         if new:
             f.write("utc,ulsd_futures,ulsd_time_utc,fi_state_diesel_mean,kalshi_markets\n")
         f.write(f"{now.isoformat(timespec='seconds')},{fu.get('price') or ''},{fu.get('price_time_utc') or ''},{fi['diesel_mean'] or ''},{len(snap['kalshi'])}\n")
-    print(json.dumps({"last_settlement": last_settle,
+    paper = {}
+    try:
+        import paper_diesel_weekly
+        paper = paper_diesel_weekly.main()
+    except Exception as e:
+        paper = {"error": str(e)[:200]}
+    print(json.dumps({"last_settlement": last_settle, "paper_weekly": paper,
                       "ulsd": fu.get("price"), "fi_diesel_mean": fi["diesel_mean"], "fi_diesel_fuel_type": fi.get("diesel_fuel_type"),
                       "kalshi_markets": len(snap["kalshi"]), "errors": errors}, indent=1))
 
