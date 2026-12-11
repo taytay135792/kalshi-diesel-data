@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T14:42:09+00:00",
+ "generated_at_utc": "2026-12-11T14:42:56+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC12-T5.390",
@@ -217,7 +217,7 @@
    "yes_ask_dollars": "0.0500",
    "last_price_dollars": "0.0400",
    "volume_fp": "6003.00",
-   "volume_24h_fp": "2929.00",
+   "volume_24h_fp": "6003.00",
    "open_interest_fp": "4327.00",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
@@ -226,8 +226,8 @@
    "ticker": "KXDIESELD-26DEC12-T5.305",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.305,
-   "yes_bid_dollars": "0.0000",
-   "yes_ask_dollars": "0.9100",
+   "yes_bid_dollars": "0.1700",
+   "yes_ask_dollars": "0.2100",
    "last_price_dollars": "0.1000",
    "volume_fp": "2062.00",
    "volume_24h_fp": "2062.00",
@@ -239,8 +239,8 @@
    "ticker": "KXDIESELD-26DEC12-T5.300",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.3,
-   "yes_bid_dollars": "0.0000",
-   "yes_ask_dollars": "0.9900",
+   "yes_bid_dollars": "0.1200",
+   "yes_ask_dollars": "0.9600",
    "last_price_dollars": "0.0000",
    "volume_fp": "0.00",
    "volume_24h_fp": "0.00",
@@ -256,7 +256,7 @@
    "yes_ask_dollars": "0.9100",
    "last_price_dollars": "0.9400",
    "volume_fp": "3749.01",
-   "volume_24h_fp": "0.00",
+   "volume_24h_fp": "3749.01",
    "open_interest_fp": "3745.01",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.2476,
-   "price_time_utc": "2026-12-11T09:32:31.000-0500",
+   "price": 3.2502,
+   "price_time_utc": "2026-12-11T09:33:17.000-0500",
    "prev_close": "3.3501",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.3676,
-   "price_time_utc": "2026-12-11T09:32:36.000-0500",
+   "price": 2.3715,
+   "price_time_utc": "2026-12-11T09:33:19.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 77.0,
-   "price_time_utc": "2026-12-11T09:32:48.000-0500",
+   "price": 76.98,
+   "price_time_utc": "2026-12-11T09:33:33.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
