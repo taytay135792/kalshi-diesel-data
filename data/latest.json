@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T14:46:07+00:00",
+ "generated_at_utc": "2026-12-11T14:46:53+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC12-T5.390",
@@ -229,9 +229,9 @@
    "yes_bid_dollars": "0.1800",
    "yes_ask_dollars": "0.1900",
    "last_price_dollars": "0.1800",
-   "volume_fp": "2062.01",
+   "volume_fp": "2242.66",
    "volume_24h_fp": "2062.00",
-   "open_interest_fp": "2062.01",
+   "open_interest_fp": "2242.66",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
   },
@@ -239,8 +239,8 @@
    "ticker": "KXDIESELD-26DEC12-T5.300",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.3,
-   "yes_bid_dollars": "0.1200",
-   "yes_ask_dollars": "0.9600",
+   "yes_bid_dollars": "0.5400",
+   "yes_ask_dollars": "0.5800",
    "last_price_dollars": "0.0000",
    "volume_fp": "0.00",
    "volume_24h_fp": "0.00",
@@ -254,10 +254,10 @@
    "floor_strike": 5.295,
    "yes_bid_dollars": "0.9000",
    "yes_ask_dollars": "0.9100",
-   "last_price_dollars": "0.9400",
-   "volume_fp": "3749.01",
+   "last_price_dollars": "0.9100",
+   "volume_fp": "3912.81",
    "volume_24h_fp": "3749.01",
-   "open_interest_fp": "3745.01",
+   "open_interest_fp": "3908.81",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
   },
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.2436,
-   "price_time_utc": "2026-12-11T09:36:20.000-0500",
+   "price": 3.2478,
+   "price_time_utc": "2026-12-11T09:37:13.000-0500",
    "prev_close": "3.3501",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.3692,
-   "price_time_utc": "2026-12-11T09:36:36.000-0500",
+   "price": 2.3693,
+   "price_time_utc": "2026-12-11T09:37:23.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 76.91,
-   "price_time_utc": "2026-12-11T09:36:45.000-0500",
+   "price": 76.92,
+   "price_time_utc": "2026-12-11T09:37:33.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
