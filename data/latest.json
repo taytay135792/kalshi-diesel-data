@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T18:39:44+00:00",
+ "generated_at_utc": "2026-12-11T18:54:44+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC12-T5.390",
@@ -241,10 +241,10 @@
    "floor_strike": 5.3,
    "yes_bid_dollars": "0.1300",
    "yes_ask_dollars": "0.1600",
-   "last_price_dollars": "0.1900",
-   "volume_fp": "18268.73",
-   "volume_24h_fp": "18268.73",
-   "open_interest_fp": "13444.79",
+   "last_price_dollars": "0.1300",
+   "volume_fp": "19220.73",
+   "volume_24h_fp": "19219.73",
+   "open_interest_fp": "13446.29",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
   },
@@ -252,11 +252,11 @@
    "ticker": "KXDIESELD-26DEC12-T5.295",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.295,
-   "yes_bid_dollars": "0.8600",
+   "yes_bid_dollars": "0.8700",
    "yes_ask_dollars": "0.8900",
-   "last_price_dollars": "0.8500",
-   "volume_fp": "15015.85",
-   "volume_24h_fp": "15015.85",
+   "last_price_dollars": "0.8900",
+   "volume_fp": "15127.35",
+   "volume_24h_fp": "15127.35",
    "open_interest_fp": "10825.26",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
@@ -486,12 +486,12 @@
    "ticker": "KXDIESELW-26DEC14-T5.32",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.32,
-   "yes_bid_dollars": "0.0100",
+   "yes_bid_dollars": "0.0000",
    "yes_ask_dollars": "0.0200",
-   "last_price_dollars": "0.0400",
-   "volume_fp": "1609.58",
-   "volume_24h_fp": "0.00",
-   "open_interest_fp": "1459.60",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "1609.59",
+   "volume_24h_fp": "0.01",
+   "open_interest_fp": "1459.61",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
   },
@@ -499,12 +499,12 @@
    "ticker": "KXDIESELW-26DEC14-T5.30",
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.3,
-   "yes_bid_dollars": "0.0100",
+   "yes_bid_dollars": "0.0000",
    "yes_ask_dollars": "0.0200",
-   "last_price_dollars": "0.0700",
-   "volume_fp": "12487.65",
-   "volume_24h_fp": "0.00",
-   "open_interest_fp": "11295.08",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "12487.66",
+   "volume_24h_fp": "0.01",
+   "open_interest_fp": "11295.09",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
   },
@@ -539,7 +539,7 @@
    "event_ticker": "KXDIESELW-26DEC14",
    "floor_strike": 5.24,
    "yes_bid_dollars": "0.7800",
-   "yes_ask_dollars": "0.8700",
+   "yes_ask_dollars": "0.8800",
    "last_price_dollars": "0.7500",
    "volume_fp": "48149.85",
    "volume_24h_fp": "22414.26",
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.2258,
-   "price_time_utc": "2026-12-11T13:30:02.000-0500",
+   "price": 3.2235,
+   "price_time_utc": "2026-12-11T13:45:08.000-0500",
    "prev_close": "3.3501",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.3563,
-   "price_time_utc": "2026-12-11T13:30:12.000-0500",
+   "price": 2.358,
+   "price_time_utc": "2026-12-11T13:45:10.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 77.18,
-   "price_time_utc": "2026-12-11T13:30:16.000-0500",
+   "price": 77.22,
+   "price_time_utc": "2026-12-11T13:45:22.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
@@ -859,7 +859,7 @@
    }
   ],
   "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 1:35 PM EST 12/11 $3.444 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 0.9 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 2.4 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 43.6 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 52.5 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.832 to 3.036 3.072 to 3.160 3.217 to 3.402 3.402 to 3.621 3.626 to 5.513 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1 ",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 1:50 PM EST 12/11 $3.444 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 0.9 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 2.4 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 43.6 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 52.5 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.832 to 3.036 3.072 to 3.161 3.217 to 3.400 3.401 to 3.622 3.625 to 5.510 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1 ",
   "selects": []
  },
  "last_settlement": {
