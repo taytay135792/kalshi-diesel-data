@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-11T14:45:20+00:00",
+ "generated_at_utc": "2026-12-11T14:46:07+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC12-T5.390",
@@ -551,22 +551,22 @@
  "futures": {
   "ulsd": {
    "symbol": "@HO.1",
-   "price": 3.2449,
-   "price_time_utc": "2026-12-11T09:35:29.000-0500",
+   "price": 3.2436,
+   "price_time_utc": "2026-12-11T09:36:20.000-0500",
    "prev_close": "3.3501",
    "via": "cnbc"
   },
   "rbob": {
    "symbol": "@RB.1",
-   "price": 2.371,
-   "price_time_utc": "2026-12-11T09:35:39.000-0500",
+   "price": 2.3692,
+   "price_time_utc": "2026-12-11T09:36:36.000-0500",
    "prev_close": "2.4785",
    "via": "cnbc"
   },
   "wti": {
    "symbol": "@CL.1",
-   "price": 76.96,
-   "price_time_utc": "2026-12-11T09:36:01.000-0500",
+   "price": 76.91,
+   "price_time_utc": "2026-12-11T09:36:45.000-0500",
    "prev_close": "81.91",
    "via": "cnbc"
   }
