@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T02:37:09+00:00",
+ "generated_at_utc": "2026-12-12T02:52:10+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELD-26DEC12-T5.390",
@@ -226,12 +226,12 @@
    "ticker": "KXDIESELD-26DEC12-T5.305",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.305,
-   "yes_bid_dollars": "0.0100",
-   "yes_ask_dollars": "0.0200",
-   "last_price_dollars": "0.0200",
-   "volume_fp": "23707.01",
-   "volume_24h_fp": "23613.43",
-   "open_interest_fp": "16095.29",
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "0.0100",
+   "last_price_dollars": "0.0100",
+   "volume_fp": "26419.62",
+   "volume_24h_fp": "26326.11",
+   "open_interest_fp": "18651.42",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
   },
@@ -252,12 +252,12 @@
    "ticker": "KXDIESELD-26DEC12-T5.295",
    "event_ticker": "KXDIESELD-26DEC12",
    "floor_strike": 5.295,
-   "yes_bid_dollars": "0.9800",
-   "yes_ask_dollars": "0.9900",
-   "last_price_dollars": "0.9800",
-   "volume_fp": "19409.81",
-   "volume_24h_fp": "19409.81",
-   "open_interest_fp": "13858.34",
+   "yes_bid_dollars": "0.9900",
+   "yes_ask_dollars": "1.0000",
+   "last_price_dollars": "0.9900",
+   "volume_fp": "20471.81",
+   "volume_24h_fp": "20471.81",
+   "open_interest_fp": "14920.34",
    "close_time": "2026-12-12T04:59:00Z",
    "open_time": "2026-12-11T14:15:00Z"
   },
@@ -542,7 +542,7 @@
    "yes_ask_dollars": "0.9000",
    "last_price_dollars": "0.9000",
    "volume_fp": "49256.40",
-   "volume_24h_fp": "20047.00",
+   "volume_24h_fp": "18047.00",
    "open_interest_fp": "33965.32",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -859,7 +859,7 @@
    }
   ],
   "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 9:35 PM EST 12/11 $3.435 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 1.8 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 3.3 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 44.5 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 51.6 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.821 to 3.026 3.049 to 3.150 3.213 to 3.393 3.401 to 3.608 3.615 to 5.525 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1 ",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 9:50 PM EST 12/11 $3.436 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 1.7 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 3.2 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 44.4 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 51.7 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.820 to 3.026 3.050 to 3.151 3.213 to 3.393 3.402 to 3.612 3.616 to 5.517 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1 ",
   "selects": []
  },
  "last_settlement": {
