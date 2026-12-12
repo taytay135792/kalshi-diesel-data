@@ -1,5 +1,5 @@
 {
- "generated_at_utc": "2026-12-12T06:07:09+00:00",
+ "generated_at_utc": "2026-12-12T06:22:10+00:00",
  "kalshi": [
   {
    "ticker": "KXDIESELW-26DEC14-T5.64",
@@ -269,7 +269,7 @@
    "yes_ask_dollars": "0.8900",
    "last_price_dollars": "0.8900",
    "volume_fp": "50637.16",
-   "volume_24h_fp": "17227.27",
+   "volume_24h_fp": "17238.42",
    "open_interest_fp": "34700.21",
    "close_time": "2026-12-14T04:59:00Z",
    "open_time": "2026-12-07T15:10:00Z"
@@ -586,7 +586,7 @@
    }
   ],
   "source_url": "https://fuelinsights.gasbuddy.com/api/HeatMap/GetMapData?regionID=500000&subRegionType=4&fuelType=1&timeType=1&masterRegionType=6&masterRegionIDForRanking=500000&calculationType=1",
-  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 1:05 AM EST 12/12 $3.430 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 2.3 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 3.8 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 45.0 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 51.1 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.850 to 3.032 3.062 to 3.151 3.214 to 3.389 3.405 to 3.616 3.619 to 5.543 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1 ",
+  "page_text_head": " FUEL INSIGHTS The Authoritative Voice On Pump Prices Home Price Tools Fuel Demand Fuel Blog Meet the Analysts FAQs Search Prices By Region Type or scroll to select country, state or MSA US CAN Sign-Up for Late Breaking Email Alerts LIVE TICKING AVG as of 1:20 AM EST 12/12 $3.430 /gal United States Regular Unleaded Gas Prices Compared to the Live Ticking Average: Prices are Down 2.3 \u00a2 from Yesterday's Avg* of $3.453 Prices are Down 3.8 \u00a2 from Last Week's Avg* of $3.468 Prices are Down 45.0 \u00a2 from Last Month's Avg* of $3.880 Prices are Up 51.1 \u00a2 from Last Year's Avg* of $2.919 * Prices are steady when change is less than \u00b1 0.5\u00a2 United States - Average for Regular Retail Fuel Prices 2.850 to 3.032 3.062 to 3.151 3.214 to 3.389 3.405 to 3.616 3.619 to 5.543 US National Retail Milestone for Regular Records Back to 2008 Date Price Highest Recorded Average 06/16/22 5.034 Lowest Recorded Average 12/29/08 1.592 Highest Average This Year 05/07/26 4.563 Lowest Average This Year 01/12/26 2.744 Highest Average Last Year 04/04/25 3.264 Lowest Average Last Year 12/29/25 2.764 Highest Average on This Day 12/11/26 3.455 Lowest Average on This Day 12/11/08 1.634 1 Year Ago 2 Years Ago Current 12/1 ",
   "selects": []
  },
  "last_settlement": {
