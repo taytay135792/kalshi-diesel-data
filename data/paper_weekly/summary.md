@@ -1,6 +1,6 @@
 # Weekly diesel paper market-making - scorecard
 
-_Updated 2026-12-12 07:07 UTC. Paper only: nothing is traded. The daily diesel market is not traded._
+_Updated 2026-12-12 07:22 UTC. Paper only: nothing is traded. The daily diesel market is not traded._
 
 Rules: on the weekly market's final day, while Monday's daily market is open, offer Yes at the daily-implied price + 3c (never at or below the weekly bid); up to 10 contracts per trade, 100 per strike.
 
